@@ -1,0 +1,13 @@
+# Escribir [[ y aceptar la primera sugerencia con Tab
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 3
+wait 5
+type  y [[Be
+wait 4
+key tab
+wait 3
+key escape
+wait 10
+exit

@@ -1,0 +1,256 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/faro-de-la-sal.png",
+ "image_size": [
+  2560,
+  2176
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 416.0,
+   "y": 1312.0,
+   "icon": "poi",
+   "label": "1. Escalera del acantilado"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1088.0,
+   "y": 1824.0,
+   "icon": "poi",
+   "label": "2. Patio del faro"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 960.0,
+   "y": 1184.0,
+   "icon": "poi",
+   "label": "3. Capilla de la Vigilia (subsuelo)"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 1696.0,
+   "y": 1888.0,
+   "icon": "poi",
+   "label": "4. Escalera de caracol"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 1632.0,
+   "y": 992.0,
+   "icon": "poi",
+   "label": "5. Sala de la linterna"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 2240.0,
+   "y": 160.0,
+   "icon": "poi",
+   "label": "6. Galería exterior"
+  },
+  {
+   "id": "dg-room-7",
+   "x": 480.0,
+   "y": 480.0,
+   "icon": "poi",
+   "label": "7. Cueva marina"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 224.0,
+   "y": 1248.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 160.0,
+   "y": 1248.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 96.0,
+   "y": 1248.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 288.0,
+   "y": 1248.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 416.0,
+   "y": 1440.0,
+   "label": "Guardián farolero",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1120.0,
+   "y": 1952.0,
+   "label": "Faro Mudo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 1120.0,
+   "y": 1888.0,
+   "label": "Faro Mudo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 1056.0,
+   "y": 1056.0,
+   "label": "Hermana Calma",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 1568.0,
+   "y": 2016.0,
+   "label": "Faro Mudo fanático",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 1824.0,
+   "y": 928.0,
+   "label": "Nahariel",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Faro de la Sal",
+  "theme": "stone",
+  "seed": 41,
+  "entrance": "door",
+  "cols": 55,
+  "rows": 44,
+  "rooms": [
+   {
+    "name": "Escalera del acantilado",
+    "note": "Doscientos escalones mojados; reto de atletismo fácil si es de noche. Se inunda con la marea alta.",
+    "w": 3,
+    "h": 11,
+    "foes": [
+     "Guardián farolero"
+    ],
+    "stairs": true
+   },
+   {
+    "name": "Patio del faro",
+    "note": "Muro bajo, pozo de agua dulce y cobertizo con aceite. Siempre dos Faros Mudos de guardia.",
+    "size": "l",
+    "floor": "cracked",
+    "props": [
+     "barrels:2",
+     "crate_small",
+     "trapdoor"
+    ],
+    "foes": [
+     "Faro Mudo",
+     "Faro Mudo"
+    ]
+   },
+   {
+    "name": "Capilla de la Vigilia (subsuelo)",
+    "note": "Nave pequeña con velas y un altar de sal; entrada tras el cobertizo.",
+    "layout": "aisle",
+    "props": [
+     "chair:4",
+     "chest"
+    ],
+    "foes": [
+     "Hermana Calma"
+    ],
+    "door": "closed"
+   },
+   {
+    "name": "Escalera de caracol",
+    "note": "Ciento ochenta peldaños pegados a la pared, con ventanas al mar.",
+    "shape": "round",
+    "foes": [
+     "Faro Mudo fanático"
+    ],
+    "from": 2,
+    "stairs": true
+   },
+   {
+    "name": "Sala de la linterna",
+    "note": "Cristal enorme y luz azul que respira, atada a una columna de bronce.",
+    "size": "l",
+    "shape": "round",
+    "floor": "deco",
+    "props": [
+     "campfire"
+    ],
+    "foes": [
+     "Nahariel"
+    ]
+   },
+   {
+    "name": "Galería exterior",
+    "note": "Balcón sin barandilla alta: escape y escenario de combate (caída al mar).",
+    "w": 8,
+    "h": 3,
+    "floor": "plain"
+   },
+   {
+    "name": "Cueva marina",
+    "note": "Trampilla bajo el altar de la capilla: un bote pequeño, salida de emergencia.",
+    "props": [
+     "crate_small"
+    ],
+    "from": 3,
+    "door": "secret",
+    "flooded": true
+   }
+  ]
+ }
+}

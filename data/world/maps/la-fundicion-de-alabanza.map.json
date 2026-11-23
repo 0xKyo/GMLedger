@@ -1,0 +1,258 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/la-fundicion-de-alabanza.png",
+ "image_size": [
+  1920,
+  2048
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 320.0,
+   "y": 1600.0,
+   "icon": "poi",
+   "label": "1. Escalera de servicio"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 288.0,
+   "y": 960.0,
+   "icon": "poi",
+   "label": "2. Hornos de Oro"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 832.0,
+   "y": 192.0,
+   "icon": "poi",
+   "label": "3. Galería de estatuas"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 1568.0,
+   "y": 992.0,
+   "icon": "poi",
+   "label": "4. Cámara del Eco"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 896.0,
+   "y": 928.0,
+   "icon": "poi",
+   "label": "5. Cripta de moneda"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 736.0,
+   "y": 1504.0,
+   "icon": "poi",
+   "label": "6. Salida"
+  },
+  {
+   "id": "dg-room-7",
+   "x": 1760.0,
+   "y": 384.0,
+   "icon": "poi",
+   "label": "7. Pasadizo a la Cima"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 288.0,
+   "y": 1824.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 288.0,
+   "y": 1888.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 288.0,
+   "y": 1952.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 288.0,
+   "y": 1760.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 224.0,
+   "y": 1504.0,
+   "label": "Dorado Guardia",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 288.0,
+   "y": 1568.0,
+   "label": "Dorado Guardia",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 352.0,
+   "y": 1120.0,
+   "label": "Dorado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 352.0,
+   "y": 800.0,
+   "label": "Dorado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 160.0,
+   "y": 864.0,
+   "label": "Coro de cantores",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 416.0,
+   "y": 288.0,
+   "label": "Lis",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-7",
+   "x": 1568.0,
+   "y": 1120.0,
+   "label": "Cantor",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "La Fundición de Alabanza",
+  "theme": "forge",
+  "seed": 91,
+  "entrance": "door",
+  "cols": 55,
+  "rows": 43,
+  "rooms": [
+   {
+    "name": "Escalera de servicio",
+    "note": "Puertas dobles con dos Dorados Guardias (élites 4); o por un conducto de aire.",
+    "size": "s",
+    "foes": [
+     "Dorado Guardia",
+     "Dorado Guardia"
+    ],
+    "stairs": true
+   },
+   {
+    "name": "Hornos de Oro",
+    "note": "Tres hornos con oro líquido; los Dorados se forman en filas.",
+    "size": "l",
+    "props": [
+     "campfire:3",
+     "crate"
+    ],
+    "foes": [
+     "Dorado",
+     "Dorado",
+     "Coro de cantores"
+    ]
+   },
+   {
+    "name": "Galería de estatuas",
+    "note": "Rostros de desaparecidos. Lis parpadea y habla un instante.",
+    "w": 14,
+    "h": 4,
+    "layout": "aisle",
+    "props": [
+     "statue:4"
+    ],
+    "foes": [
+     "Lis"
+    ]
+   },
+   {
+    "name": "Cámara del Eco",
+    "note": "Sala redonda donde se concentra el canto; si el Cantor se calla, el Eco baja.",
+    "size": "xl",
+    "shape": "round",
+    "floor": "deco",
+    "foes": [
+     "Cantor"
+    ]
+   },
+   {
+    "name": "Cripta de moneda",
+    "note": "Donde se acuña el aureus: moldes y un depósito.",
+    "props": [
+     "chest:3",
+     "crate:2",
+     "barrels"
+    ]
+   },
+   {
+    "name": "Salida",
+    "note": "Pasadizo a la Casa de los Veinte Espejos (si Verael lo abre).",
+    "size": "s",
+    "from": 5,
+    "stairs": true
+   },
+   {
+    "name": "Pasadizo a la Cima",
+    "note": "Puerta escondida que usará Aeluthor al llegar.",
+    "size": "s",
+    "from": 3,
+    "door": "secret",
+    "stairs": true
+   }
+  ]
+ }
+}

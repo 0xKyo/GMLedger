@@ -1,0 +1,13 @@
+# Retroceso al inicio de un ítem de lista lo saca de la lista
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 3 start
+wait 5
+key home
+wait 3
+key backspace
+wait 3
+key escape
+wait 10
+exit

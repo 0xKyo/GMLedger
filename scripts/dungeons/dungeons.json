@@ -1,0 +1,129 @@
+{
+ "_doc": "Descripciones de las mazmorras de la campaña para el generador (gml --gen-dungeons scripts/dungeons/dungeons.json data/world). 'location' = nombre del archivo de la ficha del lugar. Cada sala: size s|m|l|xl|hall (o w/h), shape rect|round, floor, layout pews|aisle|longtable|bridge|cauldron, props (nombre[:cantidad]), foes (fichas ocultas), from (sala a la que se conecta), door closed|open|doorway|secret, flooded, stairs, note (leyenda).",
+ "dungeons": [
+  {"location": "almacen-14", "name": "Almacén 14", "theme": "wood", "seed": 14, "rooms": [
+   {"name": "Muelle de carga (planta baja)", "size": "l", "floor": "plain", "props": ["barrels:3", "crate:2", "crate_small"], "note": "Arcadas abiertas, sacos de sal y una grúa de mano. Puerta principal con candado y compuerta de servicio abierta. Suelo mojado: menos tracción."},
+   {"name": "Oficina de Zabnum (primer piso)", "size": "s", "floor": "wood", "props": ["table", "bed", "chest"], "foes": ["Zabnum"], "note": "Mesa, catre y lámpara. En un cajón, el mapa de contrabando con 12 sellos escondidos. Zabnum espera aquí."},
+   {"name": "Depósito alto (segundo piso)", "size": "m", "floor": "wood", "props": ["barrels:3", "crate"], "foes": ["Cobrador de Peaje", "Cobrador de Peaje", "Notario de Sal"], "from": 2, "note": "Barriles de sal fina y un montacargas. Los Notarios entran por aquí."},
+   {"name": "Sótano inundado", "size": "m", "flooded": true, "props": ["trapdoor", "crate_small"], "from": 1, "door": "closed", "note": "Agua hasta la cintura y una trampilla al canal: la salida de emergencia. Tras un tablón suelto, el alijo de la Vigilia."}
+  ]},
+  {"location": "bosque-de-tumbas-de-vekhlakh", "name": "Bosque de Tumbas de Vekhlakh", "theme": "swamp", "seed": 21, "entrance": "gate", "rooms": [
+   {"name": "La orilla", "size": "m", "props": ["puddle:3", "plants:2"], "foes": ["Cadáver Brotado", "Cadáver Brotado", "Bek"], "note": "Cadáveres Brotados y enjambres. Bek espera con una lámpara; una balsa cruza el agua."},
+   {"name": "Bosque de Tumbas", "size": "xl", "props": ["tree:4", "plants:4", "puddle:2", "trap"], "note": "Lápidas, árboles con rostros y caminos que cambian con la Estación. Trampa: un círculo de hongos que hace dormir."},
+   {"name": "El Árbol Seco", "shape": "round", "size": "l", "props": ["tree", "campfire", "plants:2"], "foes": ["Seguidor del Árbol Seco", "Seguidor del Árbol Seco"], "note": "Un claro donde queman un árbol vivo. Ofrecen ayuda a cambio de que caiga el Anfitrión."},
+   {"name": "Cámara del Hospedero", "shape": "round", "size": "l", "props": ["tree:2", "plants:3", "coffin"], "foes": ["Hospedero Menor"], "note": "El Hospedero Menor (jefe 5) plantado sobre el cuerpo de Sadriel."},
+   {"name": "La tumba", "size": "s", "floor": "cracked", "props": ["coffin", "plants"], "door": "doorway", "note": "Cavidad entre las raíces con los huesos del ángel y el Hueso Sembrado."}
+  ]},
+  {"location": "catedral-mayor-de-aurithor", "name": "Catedral Mayor de Aurithor", "theme": "temple", "seed": 31, "rooms": [
+   {"name": "Las puertas de bronce", "size": "s", "floor": "deco", "foes": ["Dorado Guardia", "Dorado Guardia", "Hermano de la Alabanza"], "note": "Dobles, de cinco metros. Se abren con la Lágrima Dorada o por la fuerza."},
+   {"name": "La nave", "w": 14, "h": 7, "layout": "pews", "props": ["statue:2"], "note": "Sala larguísima con bancos y estatuas de santos; los espejos del techo reflejan luz dorada."},
+   {"name": "El coro", "size": "l", "layout": "aisle", "props": ["chair:6"], "foes": ["Serafín de Alabanza"], "note": "Galería alta con cien cantores y el Serafín de Alabanza cuando el canto se funde."},
+   {"name": "La sacristía", "size": "s", "floor": "wood", "props": ["chest", "crate_small", "table"], "from": 2, "note": "Hábitos de los Cantores, un mapa de la Cima y el libro con los nombres de los Dorados."},
+   {"name": "La escalinata a la Cima", "w": 4, "h": 10, "layout": "aisle", "stairs": true, "from": 2, "note": "Mil escalones detrás del altar mayor (puerta oculta a la Fundición tras el altar)."}
+  ]},
+  {"location": "faro-de-la-sal", "name": "Faro de la Sal", "theme": "stone", "seed": 41, "rooms": [
+   {"name": "Escalera del acantilado", "w": 3, "h": 11, "stairs": true, "foes": ["Guardián farolero"], "note": "Doscientos escalones mojados; reto de atletismo fácil si es de noche. Se inunda con la marea alta."},
+   {"name": "Patio del faro", "size": "l", "floor": "cracked", "props": ["barrels:2", "crate_small", "trapdoor"], "foes": ["Faro Mudo", "Faro Mudo"], "note": "Muro bajo, pozo de agua dulce y cobertizo con aceite. Siempre dos Faros Mudos de guardia."},
+   {"name": "Capilla de la Vigilia (subsuelo)", "size": "m", "layout": "aisle", "props": ["chair:4", "chest"], "foes": ["Hermana Calma"], "door": "closed", "note": "Nave pequeña con velas y un altar de sal; entrada tras el cobertizo."},
+   {"name": "Escalera de caracol", "shape": "round", "size": "m", "stairs": true, "foes": ["Faro Mudo fanático"], "from": 2, "note": "Ciento ochenta peldaños pegados a la pared, con ventanas al mar."},
+   {"name": "Sala de la linterna", "shape": "round", "size": "l", "floor": "deco", "props": ["campfire"], "foes": ["Nahariel"], "note": "Cristal enorme y luz azul que respira, atada a una columna de bronce."},
+   {"name": "Galería exterior", "w": 8, "h": 3, "floor": "plain", "note": "Balcón sin barandilla alta: escape y escenario de combate (caída al mar)."},
+   {"name": "Cueva marina", "size": "m", "flooded": true, "props": ["crate_small"], "from": 3, "door": "secret", "note": "Trampilla bajo el altar de la capilla: un bote pequeño, salida de emergencia."}
+  ]},
+  {"location": "horno-9-de-gorndun", "name": "Horno 9 de Gorndûn", "theme": "forge", "seed": 51, "rooms": [
+   {"name": "Portón de turno", "size": "s", "props": ["crate_small"], "foes": ["Cobrador de fichas"], "note": "Un soldado de la Cuota cobra fichas. Se entra con una ficha o colándose."},
+   {"name": "Sala de fuelles", "size": "l", "props": ["crate:2", "barrels"], "foes": ["Obreros"], "note": "Seis fuelles gigantes movidos por obreros; desde aquí se controla el aire."},
+   {"name": "Pasarela de las palancas", "w": 12, "h": 3, "floor": "grid", "props": ["chest"], "note": "Pasarela alta con el tablero de control: reducir el aire apaga el horno de a poco."},
+   {"name": "Cuarto de la colada", "shape": "round", "size": "xl", "layout": "cauldron", "foes": ["Capataz"], "note": "Olla de hierro fundido sobre cadenas. Peligro: hierro líquido."},
+   {"name": "Cuarto de herramientas", "size": "s", "props": ["chest", "crate:2"], "from": 2, "note": "Las llaves del tablero."}
+  ]},
+  {"location": "la-casa-de-las-mareas", "name": "La Casa de las Mareas", "theme": "tides", "seed": 61, "rooms": [
+   {"name": "Vestíbulo de Sellos", "size": "m", "floor": "deco", "props": ["table", "chair"], "foes": ["Escribiente ahogado"], "note": "Un escribiente pide una «entrada»: un contrato corto con letra chica. El contrato es real y vincula."},
+   {"name": "Galería de Deudas", "w": 14, "h": 4, "layout": "aisle", "props": ["statue:3"], "note": "Retratos vivientes de deudores que murmuran lo que deben."},
+   {"name": "Sala de Cuentas", "size": "l", "floor": "deco", "props": ["table:2"], "foes": ["Contador Ahogado", "Contador Ahogado", "Contador Ahogado"], "note": "Tres Contadores Ahogados; si se rompe una cláusula aparece Hashtum."},
+   {"name": "Compuertas", "size": "m", "flooded": true, "layout": "bridge", "note": "Una rueda de bronce cambia el nivel del agua: Bajo, Medio o Alto."},
+   {"name": "El Salón de las Mareas", "size": "xl", "floor": "deco", "layout": "aisle", "props": ["statue:2"], "foes": ["Mahirum"], "note": "Mahirum recibe sobre un estrado; el nivel del agua define dónde se ubica cada uno."},
+   {"name": "Oficina de correo privada", "size": "s", "floor": "wood", "props": ["table", "chest"], "from": 2, "door": "secret", "note": "Puerta con el sello de Sshavreth: cartas de la Sombra."},
+   {"name": "Gran Registro de Cifras", "size": "m", "floor": "grid", "props": ["chest:2", "crate_small"], "from": 5, "door": "secret", "note": "Se llega por la trampilla bajo el estrado del Salón."}
+  ]},
+  {"location": "la-casa-vael", "name": "La Casa Vael", "theme": "tides", "seed": 71, "rooms": [
+   {"name": "El atrio inundado", "size": "l", "flooded": true, "props": ["crate_small:2"], "foes": ["Ahogado", "Ahogado", "Ahogado"], "note": "Mostradores hundidos y ahogados contables. La marea sube cada hora."},
+   {"name": "La Cámara de Cuentas", "size": "m", "props": ["table", "chest", "chair"], "foes": ["Contador Ahogado"], "note": "Libros de deudas, algunos aún legibles."},
+   {"name": "El Archivo Seco", "size": "m", "floor": "wood", "props": ["crate:2", "chair", "table"], "door": "closed", "note": "Sala sellada que no se inunda; guarda los contratos originales."},
+   {"name": "La Bóveda Acorazada", "size": "s", "floor": "grid", "props": ["chest:2"], "door": "closed", "from": 2, "note": "Cerrada con un pagaré: hay que pagar una deuda antigua. Fondo de 2.000 kasp."},
+   {"name": "La Oficina del Director", "size": "m", "floor": "deco", "props": ["table", "chair", "chest"], "foes": ["Notario fantasma", "Cangrejo Notario"], "from": 3, "note": "Un notario fantasma sigue firmando. Libro de deudas con el nombre de Gulrûnekh."}
+  ]},
+  {"location": "la-cima", "name": "La Cima", "theme": "temple", "seed": 81, "entrance": "gate", "rooms": [
+   {"name": "La Escalinata de Mil", "w": 4, "h": 11, "layout": "aisle", "stairs": true, "note": "Mil escalones de mármol que cantan una nota al pisarlos. Hay que subir sin alabar."},
+   {"name": "La Nave de los Dorados", "w": 14, "h": 7, "layout": "aisle", "props": ["statue:4"], "foes": ["Dorado", "Dorado", "Dorado"], "note": "Estatuas que se mueven si se las nombra."},
+   {"name": "La Sala de Espejos", "size": "l", "floor": "deco", "props": ["statue:6"], "foes": ["Reflejo", "Reflejo", "Veyriel (ilusión)"], "note": "Veinte espejos que sacan Reflejos de los personajes; trampa emocional con Veyriel."},
+   {"name": "La Galería de la Alabanza", "w": 14, "h": 5, "layout": "aisle", "props": ["chair:6"], "note": "Un coro eterno; si Solaenith se unió, ayuda."},
+   {"name": "La celda de Veyriel", "size": "s", "floor": "deco", "props": ["chest"], "foes": ["Veyriel"], "door": "closed", "note": "Celda de oro con una ventana al cielo; Veyriel atado a un anillo."},
+   {"name": "El Trono", "shape": "round", "size": "xl", "floor": "deco", "props": ["statue", "chair"], "foes": ["Aeluthor"], "from": 4, "note": "Sala circular con el asiento de oro y un espejo gigante detrás."},
+   {"name": "Escalera de servicio a la Fundición", "size": "s", "stairs": true, "from": 6, "door": "secret", "note": "Detrás del trono."}
+  ]},
+  {"location": "la-fundicion-de-alabanza", "name": "La Fundición de Alabanza", "theme": "forge", "seed": 91, "rooms": [
+   {"name": "Escalera de servicio", "size": "s", "stairs": true, "foes": ["Dorado Guardia", "Dorado Guardia"], "note": "Puertas dobles con dos Dorados Guardias (élites 4); o por un conducto de aire."},
+   {"name": "Hornos de Oro", "size": "l", "props": ["campfire:3", "crate"], "foes": ["Dorado", "Dorado", "Coro de cantores"], "note": "Tres hornos con oro líquido; los Dorados se forman en filas."},
+   {"name": "Galería de estatuas", "w": 14, "h": 4, "layout": "aisle", "props": ["statue:4"], "foes": ["Lis"], "note": "Rostros de desaparecidos. Lis parpadea y habla un instante."},
+   {"name": "Cámara del Eco", "shape": "round", "size": "xl", "floor": "deco", "foes": ["Cantor"], "note": "Sala redonda donde se concentra el canto; si el Cantor se calla, el Eco baja."},
+   {"name": "Cripta de moneda", "size": "m", "props": ["chest:3", "crate:2", "barrels"], "note": "Donde se acuña el aureus: moldes y un depósito."},
+   {"name": "Salida", "size": "s", "stairs": true, "from": 5, "note": "Pasadizo a la Casa de los Veinte Espejos (si Verael lo abre)."},
+   {"name": "Pasadizo a la Cima", "size": "s", "stairs": true, "from": 3, "door": "secret", "note": "Puerta escondida que usará Aeluthor al llegar."}
+  ]},
+  {"location": "la-gran-bateria", "name": "La Gran Batería", "theme": "forge", "seed": 101, "rooms": [
+   {"name": "Calzada de Guardia", "w": 13, "h": 4, "props": ["crate:2"], "foes": ["Soldado de la Cuota", "Soldado de la Cuota", "Carcelero"], "note": "Soldados de la Cuota y Carceleros. Se entra con un disfraz o con papeles de Mahirum."},
+   {"name": "Conductos", "w": 3, "h": 12, "floor": "cracked", "props": ["puddle:2"], "note": "Tuberías de vapor y cables; el Calor sube 1 por ronda."},
+   {"name": "Cámaras de Cadenas", "size": "xl", "floor": "grid", "props": ["chair:3"], "foes": ["Carcelero de Cadenas", "Carcelero de Cadenas", "Carcelero de Cadenas"], "note": "Decenas de ángeles en celdas de hierro. Bahariel pide que le cuenten qué pasó afuera."},
+   {"name": "Sala de las Máquinas", "size": "l", "props": ["campfire:2", "crate", "cart"], "foes": ["Vigía de Hierro", "Vigía de Hierro"], "note": "Engranajes y pistones; un panel de palancas bloquea a los Vigías. Plano de todos los cables."},
+   {"name": "La Gran Batería", "shape": "round", "size": "xl", "floor": "deco", "props": ["campfire"], "foes": ["Tûrmund"], "note": "Cámara circular con Tûrmund conectado a todos los cables."},
+   {"name": "Conducto de escape a la Mina de Kûrg", "w": 3, "h": 9, "stairs": true, "from": 5, "door": "secret", "note": "Detrás de la Gran Batería."}
+  ]},
+  {"location": "la-mesa-mayor", "name": "La Mesa Mayor", "theme": "wood", "seed": 111, "rooms": [
+   {"name": "Antesala", "size": "s", "props": ["crate_small:3", "plants"], "note": "Los comensales dejan sus armas en perchas de raíz."},
+   {"name": "La mesa", "w": 15, "h": 7, "floor": "wood", "layout": "longtable", "note": "Treinta metros de madera viva con platos que aparecen solos. Ninguna violencia sobre la mesa."},
+   {"name": "La cabecera", "size": "m", "floor": "deco", "props": ["chair", "plants"], "foes": ["Gulrûnekh"], "note": "Gulrûnekh pregunta «Gul-ke?» (¿hambre?)."},
+   {"name": "La cocina", "size": "m", "props": ["campfire", "table", "barrels:2"], "foes": ["Zil"], "from": 2, "note": "Zil sirve; hay antídotos escondidos."},
+   {"name": "La Despensa", "size": "s", "floor": "cracked", "props": ["crate:3", "barrels"], "foes": ["Brote cosechado", "Brote cosechado"], "from": 4, "note": "Cuarto frío con jaulas de Brotes cosechados."}
+  ]},
+  {"location": "la-mina-de-kurg", "name": "La Mina de Kûrg", "theme": "mine", "seed": 121, "entrance": "gate", "rooms": [
+   {"name": "La Bocamina", "size": "m", "props": ["cart", "crate:2", "barrels"], "foes": ["Capataz", "Capataz"], "note": "Vigilada por Capataces."},
+   {"name": "Las Galerías", "w": 14, "h": 4, "props": ["cart", "crate_small"], "foes": ["Gusano de Mina", "Gusano de Mina"], "note": "Túneles estrechos, mineros agotados."},
+   {"name": "El Corazón", "size": "l", "props": ["campfire", "puddle"], "note": "La veta principal, con un resplandor tenue. Mecánica: el Pulso."},
+   {"name": "La Cámara Hueca", "shape": "round", "size": "xl", "floor": "cracked", "props": ["puddle:2"], "note": "Un hueco natural con forma de pecho."},
+   {"name": "El Fondo", "size": "xl", "floor": "cracked", "props": ["statue"], "foes": ["Gólem de Chatarra"], "note": "Un cuerpo enorme de metal, enterrado."}
+  ]},
+  {"location": "ssetharaa", "name": "Ssetharaa", "theme": "prison", "seed": 131, "rooms": [
+   {"name": "Atrio de Máscaras", "size": "l", "floor": "deco", "foes": ["Guardia Sin Rostro", "Guardia Sin Rostro"], "note": "Entrada: los guardias examinan los rostros."},
+   {"name": "Pasillo Único", "w": 3, "h": 12, "foes": ["Guardia Sin Rostro", "Guardia Sin Rostro"], "note": "Un solo corredor; cerrar los ojos o usar espejos neutraliza a los guardias."},
+   {"name": "Sala de Buzones", "size": "l", "props": ["crate_small:5", "chest"], "foes": ["Sserevra"], "note": "Miles de buzones con delaciones; Sserevra los lee en silencio."},
+   {"name": "Cámara de los Mudos", "size": "m", "props": ["table:2", "chair"], "foes": ["Archivero mudo", "Archivero mudo", "Archivero mudo"], "note": "Archiveros mudos: sobornar, distraer o pasar a escondidas."},
+   {"name": "La Bóveda del Pacto", "shape": "round", "size": "xl", "floor": "deco", "foes": ["Custodio Ciego"], "note": "El Custodio Ciego; se enfrenta con la mecánica de ojos."},
+   {"name": "El Pacto", "size": "s", "floor": "deco", "props": ["table", "chest"], "door": "closed", "note": "El documento original, con los artículos 6 y 9, y la Pluma de Tinta."},
+   {"name": "La celda de Veyriel", "size": "s", "props": ["chest"], "foes": ["Veyriel"], "from": 6, "door": "closed", "note": "En lo más profundo."}
+  ]},
+  {"location": "ssilar", "name": "Ssilar", "theme": "prison", "seed": 141, "rooms": [
+   {"name": "Registro", "size": "m", "props": ["table", "chair", "chest"], "foes": ["Ressha"], "note": "Mostrador con el registro de nombres. Una puerta que Ressha cierra con llave."},
+   {"name": "Celdas del Silencio", "size": "xl", "floor": "grid", "props": ["bed:5"], "foes": ["Guardia Sin Rostro", "Guardia Sin Rostro"], "note": "Celdas de cuatro por dos, paredes lisas y ojos tallados."},
+   {"name": "Patio de las Voces", "size": "xl", "shape": "round", "floor": "plain", "props": ["chair:3", "crate_small"], "foes": ["Preso 17"], "from": 1, "note": "Una vez al día los presos pueden hablar; mercado de delaciones."},
+   {"name": "Celda de Veyriel", "size": "s", "props": ["chest"], "foes": ["Veyriel"], "from": 2, "door": "closed", "note": "Sin ventana, con ojos en las paredes (uno violeta: el de Sshavreth)."},
+   {"name": "Pasillo de las Cuentas", "w": 12, "h": 3, "foes": ["Ojo de Pared"], "note": "Une la celda de Veyriel con los archivos; tormenta de delaciones."},
+   {"name": "Pozo de los Callados (salida)", "shape": "round", "size": "s", "floor": "cracked", "props": ["trapdoor"], "from": 3, "note": "Pozo seco con una escalera de cuerda; el camino para desechar presos."}
+  ]},
+  {"location": "ssimmi-ish", "name": "Ssimmi-Ish", "theme": "crypt", "seed": 151, "entrance": "gate", "rooms": [
+   {"name": "Las Puertas", "size": "s", "floor": "plain", "foes": ["Guardia mudo"], "note": "Puerta de madera sin cerradura; cartel: «No diga su nombre»."},
+   {"name": "Calle de las Casas sin Placas", "w": 14, "h": 3, "floor": "plain", "props": ["crate_small:2"], "note": "Calles casi vacías; las puertas son todas iguales."},
+   {"name": "Plaza del Olvido", "shape": "round", "size": "xl", "floor": "plain", "props": ["table", "chair:2", "tree"], "foes": ["Sin Nombre", "Sin Nombre"], "note": "Gente que se llama por apodos y juega a recordar."},
+   {"name": "Iglesia del Nombre Perdido", "w": 9, "h": 7, "floor": "wood", "layout": "pews", "foes": ["Madre Ssimmira"], "from": 3, "note": "Paredes encaladas, bancos sin dorso y estantes de letanías."},
+   {"name": "Pozo de Ssimmi", "shape": "round", "size": "s", "floor": "cracked", "props": ["puddle:2"], "from": 3, "note": "La Grieta de la Niebla: susurra nombres; baja el Olvido a cambio de recuerdos."},
+   {"name": "Casa de Sserevra", "size": "s", "floor": "wood", "props": ["table", "chair"], "from": 2, "note": "Una pared llena de palabras escritas con carbón."}
+  ]},
+  {"location": "vokhturg", "name": "Vokhtûrg", "theme": "forge", "seed": 161, "entrance": "gate", "rooms": [
+   {"name": "Empalizada", "w": 14, "h": 3, "floor": "plain", "foes": ["Lanzallamas", "Lanzallamas"], "note": "Torres con lanzallamas; sabotear una baja la Muralla en 2."},
+   {"name": "Barracas", "size": "l", "floor": "wood", "props": ["bed:5", "chest"], "foes": ["Soldado de la Cuota", "Soldado de la Cuota", "Soldado de la Cuota"], "note": "Soldados con la moral baja."},
+   {"name": "Puente de las Cenizas", "size": "m", "floor": "cracked", "props": ["plants"], "foes": ["Martillo", "Martillo"], "note": "Puente de piedra sobre una zanja de ceniza."},
+   {"name": "Torre de Mando", "shape": "round", "size": "l", "floor": "deco", "props": ["table", "chair"], "foes": ["Gunnak"], "note": "El comandante Gunnak; deserta si se elimina a Kolgrim de la inspección."},
+   {"name": "Sótano", "size": "m", "props": ["crate:3", "barrels:2", "barrels_stacked"], "stairs": true, "from": 4, "note": "Depósito de armas y comida."}
+  ]}
+ ]
+}

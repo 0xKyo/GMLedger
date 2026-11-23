@@ -1,0 +1,11 @@
+# Tab sangra un item de lista
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 3
+wait 5
+key tab
+wait 3
+key escape
+wait 10
+exit

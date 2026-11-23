@@ -1,0 +1,203 @@
+{
+  "format": 1,
+  "image": "assets/dungeons/la-mesa-mayor.png",
+  "image_size": [
+    2304,
+    1344
+  ],
+  "grid": {
+    "type": "square",
+    "size": 64.0,
+    "offset": [
+      0.0,
+      0.0
+    ],
+    "color": "#000000",
+    "opacity": 0.10000000149011612
+  },
+  "scale": {
+    "unit": "m",
+    "units_per_pixel": 0.0,
+    "units_per_cell": 1.5
+  },
+  "pins": [
+    {
+      "id": "dg-room-1",
+      "x": 448.0,
+      "y": 832.0,
+      "icon": "poi",
+      "label": "1. Antesala"
+    },
+    {
+      "id": "dg-room-2",
+      "x": 1056.0,
+      "y": 288.0,
+      "icon": "poi",
+      "label": "2. La mesa"
+    },
+    {
+      "id": "dg-room-3",
+      "x": 1088.0,
+      "y": 1120.0,
+      "icon": "poi",
+      "label": "3. La cabecera"
+    },
+    {
+      "id": "dg-room-4",
+      "x": 2080.0,
+      "y": 352.0,
+      "icon": "poi",
+      "label": "4. La cocina"
+    },
+    {
+      "id": "dg-room-5",
+      "x": 1664.0,
+      "y": 960.0,
+      "icon": "poi",
+      "label": "5. La Despensa"
+    }
+  ],
+  "tokens": [
+    {
+      "id": "dg-pj-1",
+      "x": 224.0,
+      "y": 864.0,
+      "label": "PJ1",
+      "color": "#4caf50",
+      "size": 1.0
+    },
+    {
+      "id": "dg-pj-2",
+      "x": 160.0,
+      "y": 864.0,
+      "label": "PJ2",
+      "color": "#9c27b0",
+      "size": 1.0
+    },
+    {
+      "id": "dg-pj-3",
+      "x": 96.0,
+      "y": 864.0,
+      "label": "PJ3",
+      "color": "#f44336",
+      "size": 1.0
+    },
+    {
+      "id": "dg-pj-4",
+      "x": 288.0,
+      "y": 864.0,
+      "label": "PJ4",
+      "color": "#ffeb3b",
+      "size": 1.0
+    },
+    {
+      "id": "dg-foe-1",
+      "x": 1120.0,
+      "y": 1248.0,
+      "label": "Gulrûnekh",
+      "color": "#c0392b",
+      "size": 1.0,
+      "hidden": true
+    },
+    {
+      "id": "dg-foe-2",
+      "x": 2208.0,
+      "y": 352.0,
+      "label": "Zil",
+      "color": "#c0392b",
+      "size": 1.0,
+      "hidden": true
+    },
+    {
+      "id": "dg-foe-3",
+      "x": 1760.0,
+      "y": 864.0,
+      "label": "Brote cosechado",
+      "color": "#c0392b",
+      "size": 1.0,
+      "hidden": true
+    },
+    {
+      "id": "dg-foe-4",
+      "x": 1696.0,
+      "y": 992.0,
+      "label": "Brote cosechado",
+      "color": "#c0392b",
+      "size": 1.0,
+      "hidden": true
+    }
+  ],
+  "strokes": [],
+  "fog": {
+    "enabled": false,
+    "initial": "hidden",
+    "ops": []
+  },
+  "dungeon": {
+    "name": "La Mesa Mayor",
+    "theme": "wood",
+    "seed": 111,
+    "entrance": "door",
+    "cols": 49,
+    "rows": 39,
+    "rooms": [
+      {
+        "name": "Antesala",
+        "note": "Los comensales dejan sus armas en perchas de raíz.",
+        "size": "s",
+        "props": [
+          "crate_small:3",
+          "plants"
+        ]
+      },
+      {
+        "name": "La mesa",
+        "note": "Treinta metros de madera viva con platos que aparecen solos. Ninguna violencia sobre la mesa.",
+        "w": 15,
+        "h": 7,
+        "floor": "wood",
+        "layout": "longtable"
+      },
+      {
+        "name": "La cabecera",
+        "note": "Gulrûnekh pregunta «Gul-ke?» (¿hambre?).",
+        "floor": "deco",
+        "props": [
+          "chair",
+          "plants"
+        ],
+        "foes": [
+          "Gulrûnekh"
+        ]
+      },
+      {
+        "name": "La cocina",
+        "note": "Zil sirve; hay antídotos escondidos.",
+        "props": [
+          "campfire",
+          "table",
+          "barrels:2"
+        ],
+        "foes": [
+          "Zil"
+        ],
+        "from": 2
+      },
+      {
+        "name": "La Despensa",
+        "note": "Cuarto frío con jaulas de Brotes cosechados.",
+        "size": "s",
+        "floor": "cracked",
+        "props": [
+          "crate:3",
+          "barrels"
+        ],
+        "foes": [
+          "Brote cosechado",
+          "Brote cosechado"
+        ],
+        "from": 4
+      }
+    ]
+  }
+}

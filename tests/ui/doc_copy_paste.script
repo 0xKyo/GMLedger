@@ -1,0 +1,15 @@
+# Copiar entre bloques y pegar con formato y bloques
+wait 20
+ui select Ana
+wait 10
+ui rich.select 1 0 2 3
+wait 5
+key ctrl+c
+wait 4
+ui rich.activate 3
+wait 5
+key ctrl+v
+wait 5
+key escape
+wait 10
+exit

@@ -1,0 +1,9 @@
+# Tab con una seleccion que cruza bloques sangra todos los items de lista
+wait 20
+ui select Ana
+wait 10
+ui rich.select 2 1 3 2
+wait 5
+key tab
+wait 4
+exit

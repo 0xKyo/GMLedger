@@ -1,0 +1,16 @@
+# Lectura: seleccionar con el raton cruzando bloques, copiar, y pegar en el editor
+wait 20
+ui select Ana
+wait 30
+drag 330 154 400 204
+wait 12
+key ctrl+c
+wait 10
+click 1207 68
+wait 8
+ui rich.activate 3
+wait 5
+key ctrl+v
+wait 5
+wait 30
+exit

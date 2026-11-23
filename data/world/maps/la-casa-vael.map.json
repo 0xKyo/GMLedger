@@ -1,0 +1,227 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/la-casa-vael.png",
+ "image_size": [
+  1664,
+  1472
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 512.0,
+   "y": 256.0,
+   "icon": "poi",
+   "label": "1. El atrio inundado"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1408.0,
+   "y": 352.0,
+   "icon": "poi",
+   "label": "2. La Cámara de Cuentas"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 448.0,
+   "y": 800.0,
+   "icon": "poi",
+   "label": "3. El Archivo Seco"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 1088.0,
+   "y": 1312.0,
+   "icon": "poi",
+   "label": "4. La Bóveda Acorazada"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 1216.0,
+   "y": 864.0,
+   "icon": "poi",
+   "label": "5. La Oficina del Director"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 224.0,
+   "y": 224.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 160.0,
+   "y": 224.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 96.0,
+   "y": 224.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 288.0,
+   "y": 224.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 480.0,
+   "y": 160.0,
+   "label": "Ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 608.0,
+   "y": 352.0,
+   "label": "Ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 672.0,
+   "y": 352.0,
+   "label": "Ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 1248.0,
+   "y": 352.0,
+   "label": "Contador Ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 1184.0,
+   "y": 992.0,
+   "label": "Notario fantasma",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 1184.0,
+   "y": 736.0,
+   "label": "Cangrejo Notario",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "La Casa Vael",
+  "theme": "tides",
+  "seed": 71,
+  "entrance": "door",
+  "cols": 41,
+  "rows": 33,
+  "rooms": [
+   {
+    "name": "El atrio inundado",
+    "note": "Mostradores hundidos y ahogados contables. La marea sube cada hora.",
+    "size": "l",
+    "props": [
+     "crate_small:2"
+    ],
+    "foes": [
+     "Ahogado",
+     "Ahogado",
+     "Ahogado"
+    ],
+    "flooded": true
+   },
+   {
+    "name": "La Cámara de Cuentas",
+    "note": "Libros de deudas, algunos aún legibles.",
+    "props": [
+     "table",
+     "chest",
+     "chair"
+    ],
+    "foes": [
+     "Contador Ahogado"
+    ]
+   },
+   {
+    "name": "El Archivo Seco",
+    "note": "Sala sellada que no se inunda; guarda los contratos originales.",
+    "floor": "wood",
+    "props": [
+     "crate:2",
+     "chair",
+     "table"
+    ],
+    "door": "closed"
+   },
+   {
+    "name": "La Bóveda Acorazada",
+    "note": "Cerrada con un pagaré: hay que pagar una deuda antigua. Fondo de 2.000 kasp.",
+    "size": "s",
+    "floor": "grid",
+    "props": [
+     "chest:2"
+    ],
+    "from": 2,
+    "door": "closed"
+   },
+   {
+    "name": "La Oficina del Director",
+    "note": "Un notario fantasma sigue firmando. Libro de deudas con el nombre de Gulrûnekh.",
+    "floor": "deco",
+    "props": [
+     "table",
+     "chair",
+     "chest"
+    ],
+    "foes": [
+     "Notario fantasma",
+     "Cangrejo Notario"
+    ],
+    "from": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,521 @@
+{
+ "features": [
+  {
+   "code": 86,
+   "file": "vulcano",
+   "hash": "cade12a2f911a11d"
+  },
+  {
+   "code": 70,
+   "file": "forest",
+   "hash": "99c02ee54e2996fb"
+  },
+  {
+   "code": 46,
+   "file": "tundra",
+   "hash": "cdfaec2d1c3a82e5"
+  },
+  {
+   "code": 116,
+   "file": "trees",
+   "hash": "c0a7de1c679377a8"
+  },
+  {
+   "code": 126,
+   "file": "water",
+   "hash": "6a66fb22689b0eaa"
+  },
+  {
+   "code": 104,
+   "file": "hills",
+   "hash": "c07748791c1c07e2"
+  },
+  {
+   "code": 61,
+   "file": "river",
+   "hash": "897443f8e7f4525f"
+  },
+  {
+   "code": 80,
+   "file": "portal",
+   "hash": "e94f1f9ba8f56853"
+  },
+  {
+   "code": 77,
+   "file": "mountains",
+   "hash": "3f5b3a7de2ded717"
+  },
+  {
+   "code": 111,
+   "file": "lake",
+   "hash": "d8fc48d46df68768"
+  },
+  {
+   "code": 118,
+   "file": "village",
+   "hash": "d4a0296dcb7cddfa"
+  },
+  {
+   "code": 67,
+   "file": "city",
+   "hash": "1992babb48647bda"
+  },
+  {
+   "code": 84,
+   "file": "tower",
+   "hash": "10bac25c0799f335"
+  },
+  {
+   "code": 99,
+   "file": "community",
+   "hash": "80550e4785b43a2d"
+  },
+  {
+   "code": 65,
+   "file": "cave",
+   "hash": "b1f4188f14e57aac"
+  },
+  {
+   "code": 72,
+   "file": "hole",
+   "hash": "9ce56213e32685f6"
+  },
+  {
+   "code": 120,
+   "file": "dead-trees",
+   "hash": "e293cf55c14fd241"
+  },
+  {
+   "code": 82,
+   "file": "ruins",
+   "hash": "bd1d0d2512e2bff3"
+  },
+  {
+   "code": 71,
+   "file": "graveyard",
+   "hash": "9850e477aa478035"
+  },
+  {
+   "code": 119,
+   "file": "swamp",
+   "hash": "82fa6978b1d82a50"
+  },
+  {
+   "code": 73,
+   "file": "floating-Island",
+   "hash": "b4877af525fd8546"
+  },
+  {
+   "code": 75,
+   "file": "keep",
+   "hash": "2f38dfa1208e88a3"
+  },
+  {
+   "code": 87,
+   "file": "wonder",
+   "hash": "0c493d188dfe224d"
+  },
+  {
+   "code": 89,
+   "file": "cristals",
+   "hash": "1699e8f2b5759b7e"
+  },
+  {
+   "code": 83,
+   "file": "stones",
+   "hash": "03de1e29f4d78975"
+  },
+  {
+   "code": 97,
+   "file": "farms",
+   "hash": "6e6570ffe026b09c"
+  },
+  {
+   "code": 122,
+   "file": "fog",
+   "hash": "83e1ec152be1c571"
+  },
+  {
+   "code": 192,
+   "file": "canyon",
+   "hash": "dd53f40adc485329"
+  },
+  {
+   "code": 193,
+   "file": "dune",
+   "hash": "05b3bfd30181387f"
+  },
+  {
+   "code": 194,
+   "file": "sand-clearing",
+   "hash": "57d5c0de83478151"
+  },
+  {
+   "code": 195,
+   "file": "stone-circle",
+   "hash": "39fb44fb47b39682"
+  },
+  {
+   "code": 196,
+   "file": "cactus",
+   "hash": "dbd717c089c0508e"
+  },
+  {
+   "code": 197,
+   "file": "desert_07_dry"
+  },
+  {
+   "code": 198,
+   "file": "desert-temple",
+   "hash": "3f52fd2124a9b4b6"
+  },
+  {
+   "code": 199,
+   "file": "oasis",
+   "hash": "a75f105197502f4e"
+  },
+  {
+   "code": 200,
+   "file": "desert_10_hole"
+  },
+  {
+   "code": 201,
+   "file": "cave_2",
+   "hash": "52378713c9d2d4ee"
+  },
+  {
+   "code": 202,
+   "file": "desert_12_hillsAndTrees"
+  },
+  {
+   "code": 203,
+   "file": "desert_13_floatingIsland",
+   "hash": "05ccb8aec437645c"
+  },
+  {
+   "code": 204,
+   "file": "desert_14_house",
+   "hash": "ea18c698ef511950"
+  },
+  {
+   "code": 205,
+   "file": "desert_15_village",
+   "hash": "1bb633db9b4970cb"
+  },
+  {
+   "code": 206,
+   "file": "watchtower",
+   "hash": "7b35d2b0029b828d"
+  },
+  {
+   "code": 207,
+   "file": "desert_17_ruins",
+   "hash": "01a695d940e72126"
+  },
+  {
+   "code": 208,
+   "file": "desert_18_blast",
+   "hash": "c55313c6f62c8743"
+  },
+  {
+   "code": 209,
+   "file": "desert_19_road",
+   "hash": "2d5f8430416a85a8"
+  },
+  {
+   "code": 210,
+   "file": "pyramid",
+   "hash": "fffc55250bba49c0"
+  },
+  {
+   "code": 211,
+   "file": "forest_01_full",
+   "hash": "d728fcdcff5448ac"
+  },
+  {
+   "code": 212,
+   "file": "forest_02_fewTrees",
+   "hash": "00d2db2165de6742"
+  },
+  {
+   "code": 213,
+   "file": "forest_03_clearing",
+   "hash": "e4027b6d63d64742"
+  },
+  {
+   "code": 214,
+   "file": "forest_04_dead",
+   "hash": "6c6d69c6feaa16c6"
+  },
+  {
+   "code": 215,
+   "file": "forest_05_rift",
+   "hash": "c231c27be6b8b5a0"
+  },
+  {
+   "code": 216,
+   "file": "forest_06_wildBushes",
+   "hash": "6d1f43b91307ee4a"
+  },
+  {
+   "code": 217,
+   "file": "forest_07_spikes",
+   "hash": "d98a2e8fbe36b190"
+  },
+  {
+   "code": 218,
+   "file": "forest_08_spider",
+   "hash": "e1a08b36f6061c20"
+  },
+  {
+   "code": 219,
+   "file": "forest_09_tree",
+   "hash": "d1fa67a4bfb41ede"
+  },
+  {
+   "code": 220,
+   "file": "forest_10_mushroom",
+   "hash": "441a39bd56eb5282"
+  },
+  {
+   "code": 221,
+   "file": "forest_11_cave",
+   "hash": "64ba52162f810f30"
+  },
+  {
+   "code": 222,
+   "file": "forest_12_hill",
+   "hash": "413d1210ff280a12"
+  },
+  {
+   "code": 223,
+   "file": "forest_14_house",
+   "hash": "3882c6719f73fd07"
+  },
+  {
+   "code": 224,
+   "file": "forest_15_village",
+   "hash": "d3bbe9ba0386b17f"
+  },
+  {
+   "code": 225,
+   "file": "forest_16_watchTower",
+   "hash": "5e70f81241867193"
+  },
+  {
+   "code": 226,
+   "file": "forest_17_ruins",
+   "hash": "b09c2d4bfea7d2c8"
+  },
+  {
+   "code": 227,
+   "file": "forest_18_blast",
+   "hash": "1ef4cc1bdd5c13e2"
+  },
+  {
+   "code": 228,
+   "file": "forest_19_road",
+   "hash": "04b9e53a4759b3e4"
+  },
+  {
+   "code": 229,
+   "file": "forest_20_temple",
+   "hash": "e720cffe8caf1da5"
+  },
+  {
+   "code": 230,
+   "file": "mountain_01_full",
+   "hash": "84bb7eac1cbfb80f"
+  },
+  {
+   "code": 231,
+   "file": "mountain_02_fewMount",
+   "hash": "c40d7f0d06f128e5"
+  },
+  {
+   "code": 232,
+   "file": "plateau",
+   "hash": "38193c59f3abea7b"
+  },
+  {
+   "code": 233,
+   "file": "mountain_04_vulcano",
+   "hash": "d481a5e1670d2abc"
+  },
+  {
+   "code": 234,
+   "file": "mountain_05_rift",
+   "hash": "18875fb7aa7cd9c5"
+  },
+  {
+   "code": 235,
+   "file": "mountain_06_hills",
+   "hash": "ae2b8e755638143e"
+  },
+  {
+   "code": 236,
+   "file": "mountain_07_spikes",
+   "hash": "e5a0bb61c3b9ba55"
+  },
+  {
+   "code": 237,
+   "file": "mountain_08_gates",
+   "hash": "fa9767a979619301"
+  },
+  {
+   "code": 238,
+   "file": "mountain_09_peak",
+   "hash": "8bddcf98fe60bed5"
+  },
+  {
+   "code": 239,
+   "file": "mountain_10_bridge",
+   "hash": "805ac6b3286e02c0"
+  },
+  {
+   "code": 240,
+   "file": "mountain_11_cave",
+   "hash": "dfd3dd99b47e73fd"
+  },
+  {
+   "code": 241,
+   "file": "mountain_12_forest",
+   "hash": "46ae6d6a56235e67"
+  },
+  {
+   "code": 242,
+   "file": "mountain_13_obelisk",
+   "hash": "935d581249850c71"
+  },
+  {
+   "code": 243,
+   "file": "mountain_14_house",
+   "hash": "070a0d8e9c452efa"
+  },
+  {
+   "code": 244,
+   "file": "mountain_15_village",
+   "hash": "61ced5b92e92e5b1"
+  },
+  {
+   "code": 245,
+   "file": "mountain_16_watchTower",
+   "hash": "229e3660b5626e0c"
+  },
+  {
+   "code": 246,
+   "file": "mountain_17_ruins",
+   "hash": "b51638cad8a38d80"
+  },
+  {
+   "code": 247,
+   "file": "mountain_18_blast",
+   "hash": "855ad91ce475641d"
+  },
+  {
+   "code": 248,
+   "file": "mountain_19_road",
+   "hash": "5fac5e927a0f63ca"
+  },
+  {
+   "code": 249,
+   "file": "mountain_20_temple",
+   "hash": "dd5edb8afe4c4694"
+  },
+  {
+   "code": 250,
+   "file": "tundra_01_full",
+   "hash": "c6cbe70e8502fb2f"
+  },
+  {
+   "code": 251,
+   "file": "tundra_02_few",
+   "hash": "443760c99dc4a8c0"
+  },
+  {
+   "code": 252,
+   "file": "tundra_04_snowStorm",
+   "hash": "c1acf051d15458c3"
+  },
+  {
+   "code": 253,
+   "file": "tundra_05_rift",
+   "hash": "f892ca3bf73f3e60"
+  },
+  {
+   "code": 254,
+   "file": "tundra_06_forest",
+   "hash": "872372772b2f14a5"
+  },
+  {
+   "code": 255,
+   "file": "tundra_07_shatteredLand",
+   "hash": "629bb9fb5bd94baf"
+  },
+  {
+   "code": 161,
+   "file": "tundra_08_barrier",
+   "hash": "f3bf8b8f105b8a21"
+  },
+  {
+   "code": 162,
+   "file": "tundra_09_summit",
+   "hash": "07f4f09f8a3ed334"
+  },
+  {
+   "code": 163,
+   "file": "tundra_10_iceBridge",
+   "hash": "b0ef2e04116f8295"
+  },
+  {
+   "code": 164,
+   "file": "tundra_11_cave",
+   "hash": "5b20fe06e5f1bf9c"
+  },
+  {
+   "code": 165,
+   "file": "tundra_12_shards",
+   "hash": "a08dc1b4b94e87fd"
+  },
+  {
+   "code": 166,
+   "file": "tundra_13_iceblock",
+   "hash": "3bddbc0397d812d3"
+  },
+  {
+   "code": 167,
+   "file": "tundra_14_house",
+   "hash": "55c1e985a006d4dc"
+  },
+  {
+   "code": 168,
+   "file": "tundra_15_village",
+   "hash": "6f3b4c7256b87307"
+  },
+  {
+   "code": 169,
+   "file": "tundra_16_tower",
+   "hash": "93654b0784ad5a31"
+  },
+  {
+   "code": 170,
+   "file": "tundra_17_ruins",
+   "hash": "ea16ad4e18d72fcf"
+  },
+  {
+   "code": 171,
+   "file": "tundra_18_blast",
+   "hash": "4421ecd22e8f4901"
+  },
+  {
+   "code": 172,
+   "file": "tundra_19_road",
+   "hash": "6e316300c8cc5d28"
+  },
+  {
+   "code": 173,
+   "file": "tundra_20_temple",
+   "hash": "8d45dcf3e8f9be0e"
+  }
+ ]
+}

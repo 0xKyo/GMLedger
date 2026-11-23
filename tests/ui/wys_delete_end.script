@@ -1,0 +1,13 @@
+# Supr al final de un bloque trae el texto del siguiente
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 0
+wait 5
+key delete
+wait 4
+type _
+wait 3
+key escape
+wait 10
+exit

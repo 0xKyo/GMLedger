@@ -1,0 +1,279 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/la-cima.png",
+ "image_size": [
+  2624,
+  2432
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 2112.0,
+   "y": 1760.0,
+   "icon": "poi",
+   "label": "1. La Escalinata de Mil"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 2112.0,
+   "y": 992.0,
+   "icon": "poi",
+   "label": "2. La Nave de los Dorados"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 2176.0,
+   "y": 288.0,
+   "icon": "poi",
+   "label": "3. La Sala de Espejos"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 1344.0,
+   "y": 352.0,
+   "icon": "poi",
+   "label": "4. La Galería de la Alabanza"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 1088.0,
+   "y": 896.0,
+   "icon": "poi",
+   "label": "5. La celda de Veyriel"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 352.0,
+   "y": 608.0,
+   "icon": "poi",
+   "label": "6. El Trono"
+  },
+  {
+   "id": "dg-room-7",
+   "x": 512.0,
+   "y": 1216.0,
+   "icon": "poi",
+   "label": "7. Escalera de servicio a la Fundición"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 2080.0,
+   "y": 2208.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 2080.0,
+   "y": 2272.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 2080.0,
+   "y": 2336.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 2080.0,
+   "y": 2144.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 2272.0,
+   "y": 1184.0,
+   "label": "Dorado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 2528.0,
+   "y": 928.0,
+   "label": "Dorado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 2464.0,
+   "y": 992.0,
+   "label": "Dorado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 2144.0,
+   "y": 160.0,
+   "label": "Reflejo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 2272.0,
+   "y": 96.0,
+   "label": "Reflejo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 2336.0,
+   "y": 224.0,
+   "label": "Veyriel (ilusión)",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-7",
+   "x": 1184.0,
+   "y": 864.0,
+   "label": "Veyriel",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-8",
+   "x": 160.0,
+   "y": 416.0,
+   "label": "Aeluthor",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "La Cima",
+  "theme": "temple",
+  "seed": 81,
+  "entrance": "gate",
+  "cols": 66,
+  "rows": 52,
+  "rooms": [
+   {
+    "name": "La Escalinata de Mil",
+    "note": "Mil escalones de mármol que cantan una nota al pisarlos. Hay que subir sin alabar.",
+    "w": 4,
+    "h": 11,
+    "layout": "aisle",
+    "stairs": true
+   },
+   {
+    "name": "La Nave de los Dorados",
+    "note": "Estatuas que se mueven si se las nombra.",
+    "w": 14,
+    "h": 7,
+    "layout": "aisle",
+    "props": [
+     "statue:4"
+    ],
+    "foes": [
+     "Dorado",
+     "Dorado",
+     "Dorado"
+    ]
+   },
+   {
+    "name": "La Sala de Espejos",
+    "note": "Veinte espejos que sacan Reflejos de los personajes; trampa emocional con Veyriel.",
+    "size": "l",
+    "floor": "deco",
+    "props": [
+     "statue:6"
+    ],
+    "foes": [
+     "Reflejo",
+     "Reflejo",
+     "Veyriel (ilusión)"
+    ]
+   },
+   {
+    "name": "La Galería de la Alabanza",
+    "note": "Un coro eterno; si Solaenith se unió, ayuda.",
+    "w": 14,
+    "h": 5,
+    "layout": "aisle",
+    "props": [
+     "chair:6"
+    ]
+   },
+   {
+    "name": "La celda de Veyriel",
+    "note": "Celda de oro con una ventana al cielo; Veyriel atado a un anillo.",
+    "size": "s",
+    "floor": "deco",
+    "props": [
+     "chest"
+    ],
+    "foes": [
+     "Veyriel"
+    ],
+    "door": "closed"
+   },
+   {
+    "name": "El Trono",
+    "note": "Sala circular con el asiento de oro y un espejo gigante detrás.",
+    "size": "xl",
+    "shape": "round",
+    "floor": "deco",
+    "props": [
+     "statue",
+     "chair"
+    ],
+    "foes": [
+     "Aeluthor"
+    ],
+    "from": 4
+   },
+   {
+    "name": "Escalera de servicio a la Fundición",
+    "note": "Detrás del trono.",
+    "size": "s",
+    "from": 6,
+    "door": "secret",
+    "stairs": true
+   }
+  ]
+ }
+}

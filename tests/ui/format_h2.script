@@ -1,0 +1,11 @@
+# Convertir un párrafo en título 2 desde la barra
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+ui rich.format h2
+wait 5
+key escape
+wait 10
+exit

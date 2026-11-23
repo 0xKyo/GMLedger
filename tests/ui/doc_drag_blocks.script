@@ -1,0 +1,11 @@
+# Arrastrar el raton de un bloque a otro y escribir
+wait 20
+ui select Ana
+wait 10
+drag 420 181 380 233
+wait 6
+type Z
+wait 3
+key escape
+wait 10
+exit

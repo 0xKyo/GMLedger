@@ -1,0 +1,190 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/almacen-14.png",
+ "image_size": [
+  1792,
+  1472
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 896.0,
+   "y": 768.0,
+   "icon": "poi",
+   "label": "1. Muelle de carga (planta baja)"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1600.0,
+   "y": 640.0,
+   "icon": "poi",
+   "label": "2. Oficina de Zabnum (primer piso)"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 1088.0,
+   "y": 224.0,
+   "icon": "poi",
+   "label": "3. Depósito alto (segundo piso)"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 224.0,
+   "y": 1248.0,
+   "icon": "poi",
+   "label": "4. Sótano inundado"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 544.0,
+   "y": 672.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 480.0,
+   "y": 672.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 416.0,
+   "y": 672.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 608.0,
+   "y": 672.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 1632.0,
+   "y": 672.0,
+   "label": "Zabnum",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1184.0,
+   "y": 224.0,
+   "label": "Cobrador de Peaje",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 1184.0,
+   "y": 352.0,
+   "label": "Cobrador de Peaje",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 1056.0,
+   "y": 288.0,
+   "label": "Notario de Sal",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Almacén 14",
+  "theme": "wood",
+  "seed": 14,
+  "entrance": "door",
+  "cols": 41,
+  "rows": 33,
+  "rooms": [
+   {
+    "name": "Muelle de carga (planta baja)",
+    "note": "Arcadas abiertas, sacos de sal y una grúa de mano. Puerta principal con candado y compuerta de servicio abierta. Suelo mojado: menos tracción.",
+    "size": "l",
+    "floor": "plain",
+    "props": [
+     "barrels:3",
+     "crate:2",
+     "crate_small"
+    ]
+   },
+   {
+    "name": "Oficina de Zabnum (primer piso)",
+    "note": "Mesa, catre y lámpara. En un cajón, el mapa de contrabando con 12 sellos escondidos. Zabnum espera aquí.",
+    "size": "s",
+    "floor": "wood",
+    "props": [
+     "table",
+     "bed",
+     "chest"
+    ],
+    "foes": [
+     "Zabnum"
+    ]
+   },
+   {
+    "name": "Depósito alto (segundo piso)",
+    "note": "Barriles de sal fina y un montacargas. Los Notarios entran por aquí.",
+    "floor": "wood",
+    "props": [
+     "barrels:3",
+     "crate"
+    ],
+    "foes": [
+     "Cobrador de Peaje",
+     "Cobrador de Peaje",
+     "Notario de Sal"
+    ],
+    "from": 2
+   },
+   {
+    "name": "Sótano inundado",
+    "note": "Agua hasta la cintura y una trampilla al canal: la salida de emergencia. Tras un tablón suelto, el alijo de la Vigilia.",
+    "props": [
+     "trapdoor",
+     "crate_small"
+    ],
+    "from": 1,
+    "door": "closed",
+    "flooded": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+# Escribir con una seleccion entre bloques la reemplaza
+wait 20
+ui select Ana
+wait 10
+ui rich.select 1 0 3 3
+wait 5
+type X
+wait 4
+key escape
+wait 10
+exit

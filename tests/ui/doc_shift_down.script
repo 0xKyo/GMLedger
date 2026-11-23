@@ -1,0 +1,15 @@
+# Mayus+Abajo en el ultimo renglon extiende la seleccion al bloque siguiente
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1 start
+wait 5
+key shift+down
+wait 3
+key shift+down
+wait 3
+key backspace
+wait 4
+key escape
+wait 10
+exit

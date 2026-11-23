@@ -1,0 +1,244 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/ssilar.png",
+ "image_size": [
+  2880,
+  2240
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 960.0,
+   "y": 1408.0,
+   "icon": "poi",
+   "label": "1. Registro"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 2048.0,
+   "y": 1440.0,
+   "icon": "poi",
+   "label": "2. Celdas del Silencio"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 416.0,
+   "y": 416.0,
+   "icon": "poi",
+   "label": "3. Patio de las Voces"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 2688.0,
+   "y": 1792.0,
+   "icon": "poi",
+   "label": "4. Celda de Veyriel"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 1664.0,
+   "y": 2080.0,
+   "icon": "poi",
+   "label": "5. Pasillo de las Cuentas"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 416.0,
+   "y": 1184.0,
+   "icon": "poi",
+   "label": "6. Pozo de los Callados (salida)"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 736.0,
+   "y": 1376.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 672.0,
+   "y": 1376.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 608.0,
+   "y": 1376.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 800.0,
+   "y": 1376.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 928.0,
+   "y": 1440.0,
+   "label": "Ressha",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1824.0,
+   "y": 1568.0,
+   "label": "Guardia Sin Rostro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 2272.0,
+   "y": 1312.0,
+   "label": "Guardia Sin Rostro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 160.0,
+   "y": 224.0,
+   "label": "Preso 17",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 2720.0,
+   "y": 1696.0,
+   "label": "Veyriel",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 1696.0,
+   "y": 2144.0,
+   "label": "Ojo de Pared",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Ssilar",
+  "theme": "prison",
+  "seed": 141,
+  "entrance": "door",
+  "cols": 59,
+  "rows": 47,
+  "rooms": [
+   {
+    "name": "Registro",
+    "note": "Mostrador con el registro de nombres. Una puerta que Ressha cierra con llave.",
+    "props": [
+     "table",
+     "chair",
+     "chest"
+    ],
+    "foes": [
+     "Ressha"
+    ]
+   },
+   {
+    "name": "Celdas del Silencio",
+    "note": "Celdas de cuatro por dos, paredes lisas y ojos tallados.",
+    "size": "xl",
+    "floor": "grid",
+    "props": [
+     "bed:5"
+    ],
+    "foes": [
+     "Guardia Sin Rostro",
+     "Guardia Sin Rostro"
+    ]
+   },
+   {
+    "name": "Patio de las Voces",
+    "note": "Una vez al día los presos pueden hablar; mercado de delaciones.",
+    "size": "xl",
+    "shape": "round",
+    "floor": "plain",
+    "props": [
+     "chair:3",
+     "crate_small"
+    ],
+    "foes": [
+     "Preso 17"
+    ],
+    "from": 1
+   },
+   {
+    "name": "Celda de Veyriel",
+    "note": "Sin ventana, con ojos en las paredes (uno violeta: el de Sshavreth).",
+    "size": "s",
+    "props": [
+     "chest"
+    ],
+    "foes": [
+     "Veyriel"
+    ],
+    "from": 2,
+    "door": "closed"
+   },
+   {
+    "name": "Pasillo de las Cuentas",
+    "note": "Une la celda de Veyriel con los archivos; tormenta de delaciones.",
+    "w": 12,
+    "h": 3,
+    "foes": [
+     "Ojo de Pared"
+    ]
+   },
+   {
+    "name": "Pozo de los Callados (salida)",
+    "note": "Pozo seco con una escalera de cuerda; el camino para desechar presos.",
+    "size": "s",
+    "shape": "round",
+    "floor": "cracked",
+    "props": [
+     "trapdoor"
+    ],
+    "from": 3
+   }
+  ]
+ }
+}

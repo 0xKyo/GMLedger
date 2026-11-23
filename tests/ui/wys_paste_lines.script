@@ -1,0 +1,14 @@
+# Pegar texto con varios renglones lo reparte en parrafos
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+key home
+ui clip Uno\nDos\nTres
+wait 3
+key ctrl+v
+wait 5
+key escape
+wait 10
+exit

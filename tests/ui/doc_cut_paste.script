@@ -1,0 +1,15 @@
+# Cortar entre bloques
+wait 20
+ui select Ana
+wait 10
+ui rich.select 2 0 3 3
+wait 5
+key ctrl+x
+wait 5
+ui rich.activate 1 start
+wait 5
+key ctrl+v
+wait 5
+key escape
+wait 10
+exit

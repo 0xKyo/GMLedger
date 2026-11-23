@@ -1,0 +1,9 @@
+# Ctrl+B sobre varios bloques
+wait 20
+ui select Ana
+wait 10
+ui rich.select 1 9 3 2
+wait 5
+key ctrl+b
+wait 4
+exit

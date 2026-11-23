@@ -1,0 +1,2497 @@
+{
+ "format": 1,
+ "image": "",
+ "grid": {
+  "type": "none",
+  "size": 70.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#ffffff",
+  "opacity": 0.25
+ },
+ "scale": {
+  "unit": "km",
+  "units_per_pixel": 2.4056,
+  "units_per_cell": 100
+ },
+ "pins": [
+  {
+   "id": "p00000",
+   "x": 636.0,
+   "y": 1247.1,
+   "icon": "label",
+   "label": "Bīt Tāmtim",
+   "target": "bit-tamtim-4aa3",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00001",
+   "x": 456.0,
+   "y": 436.5,
+   "icon": "label",
+   "label": "Bīt Nūrim",
+   "target": "bit-nurim-3a6c",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00002",
+   "x": 420.0,
+   "y": 789.8,
+   "icon": "label",
+   "label": "Eleppum Rabûm",
+   "target": "eleppum-rabum-5a33",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00003",
+   "x": 924.0,
+   "y": 1080.8,
+   "icon": "label",
+   "label": "Ālum Hubullim",
+   "target": "alum-hubullim-a74f",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00004",
+   "x": 852.0,
+   "y": 1205.5,
+   "icon": "label",
+   "label": "Ālum Tābtim",
+   "target": "alum-tabtim-8220",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00005",
+   "x": 420.0,
+   "y": 997.7,
+   "icon": "label",
+   "label": "Dūr Eleppim",
+   "target": "dur-eleppim-8f80",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00006",
+   "x": 456.0,
+   "y": 1184.7,
+   "icon": "label",
+   "label": "Mūt Eleppī",
+   "target": "mut-eleppi-3a67",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00007",
+   "x": 1284.0,
+   "y": 873.0,
+   "icon": "label",
+   "label": "Dūr Kaspim",
+   "target": "dur-kaspim-5f1d",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00008",
+   "x": 960.0,
+   "y": 1267.9,
+   "icon": "label",
+   "label": "Ālum Mūshim",
+   "target": "alum-mushim-778b",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00009",
+   "x": 996.0,
+   "y": 457.3,
+   "icon": "label",
+   "label": "Ssehrema",
+   "target": "ssehrema-3256",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00010",
+   "x": 1176.0,
+   "y": 602.8,
+   "icon": "label",
+   "label": "Ssetharaa",
+   "target": "ssetharaa-581e",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00011",
+   "x": 780.0,
+   "y": 249.4,
+   "icon": "label",
+   "label": "Sheerissh",
+   "target": "sheerissh-aa09",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00012",
+   "x": 1104.0,
+   "y": 561.2,
+   "icon": "label",
+   "label": "Ssirassa",
+   "target": "ssirassa-a126",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00013",
+   "x": 744.0,
+   "y": 394.9,
+   "icon": "label",
+   "label": "Ssimmi-Ish",
+   "target": "ssimmi-ish-2131",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00014",
+   "x": 1428.0,
+   "y": 457.3,
+   "icon": "label",
+   "label": "Ssilar",
+   "target": "ssilar-1f2e",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00015",
+   "x": 1140.0,
+   "y": 706.7,
+   "icon": "label",
+   "label": "Ssevilash",
+   "target": "ssevilash-a3e4",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00016",
+   "x": 1392.0,
+   "y": 561.2,
+   "icon": "label",
+   "label": "Hessarra",
+   "target": "hessarra-3052",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00017",
+   "x": 1500.0,
+   "y": 1080.8,
+   "icon": "label",
+   "label": "Aurithor",
+   "target": "aurithor-dd28",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00018",
+   "x": 1392.0,
+   "y": 1018.4,
+   "icon": "label",
+   "label": "Monaelith",
+   "target": "monaelith-974e",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00019",
+   "x": 1428.0,
+   "y": 1163.9,
+   "icon": "label",
+   "label": "Solaethim",
+   "target": "solaethim-e98c",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00020",
+   "x": 1680.0,
+   "y": 1101.6,
+   "icon": "label",
+   "label": "Thanaurith",
+   "target": "thanaurith-edba",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00021",
+   "x": 1428.0,
+   "y": 914.5,
+   "icon": "label",
+   "label": "Legaethim",
+   "target": "legaethim-b4db",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00022",
+   "x": 1860.0,
+   "y": 1163.9,
+   "icon": "label",
+   "label": "Maiaurith",
+   "target": "maiaurith-a594",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00023",
+   "x": 1752.0,
+   "y": 1060.0,
+   "icon": "label",
+   "label": "Ouranethor",
+   "target": "ouranethor-2f5b",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00024",
+   "x": 1608.0,
+   "y": 1101.6,
+   "icon": "label",
+   "label": "Bonaelith",
+   "target": "bonaelith-6758",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00025",
+   "x": 2184.0,
+   "y": 519.6,
+   "icon": "label",
+   "label": "Khârdûn",
+   "target": "khardun-aa39",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00026",
+   "x": 2148.0,
+   "y": 665.1,
+   "icon": "label",
+   "label": "Gorndûn",
+   "target": "gorndun-db6b",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00027",
+   "x": 2076.0,
+   "y": 789.8,
+   "icon": "label",
+   "label": "Rûgdûn",
+   "target": "rugdun-1595",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00028",
+   "x": 2184.0,
+   "y": 270.2,
+   "icon": "label",
+   "label": "Drakdûn",
+   "target": "drakdun-adf5",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00029",
+   "x": 2256.0,
+   "y": 187.1,
+   "icon": "label",
+   "label": "Tûddûn",
+   "target": "tuddun-49fb",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00030",
+   "x": 2076.0,
+   "y": 291.0,
+   "icon": "label",
+   "label": "Borgorn",
+   "target": "borgorn-2309",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00031",
+   "x": 2148.0,
+   "y": 956.1,
+   "icon": "label",
+   "label": "Vokhtûrg",
+   "target": "vokhturg-a1c2",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00032",
+   "x": 1680.0,
+   "y": 353.3,
+   "icon": "label",
+   "label": "Lakhkral",
+   "target": "lakhkral-1bc2",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00033",
+   "x": 1824.0,
+   "y": 478.0,
+   "icon": "label",
+   "label": "Gulkral",
+   "target": "gulkral-18c6",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00034",
+   "x": 1860.0,
+   "y": 291.0,
+   "icon": "label",
+   "label": "Lorkral",
+   "target": "lorkral-2fd1",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00035",
+   "x": 1788.0,
+   "y": 623.5,
+   "icon": "label",
+   "label": "Zurlakh",
+   "target": "zurlakh-3b87",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00036",
+   "x": 1536.0,
+   "y": 394.9,
+   "icon": "label",
+   "label": "Nemkral",
+   "target": "nemkral-8001",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00037",
+   "x": 1644.0,
+   "y": 540.4,
+   "icon": "label",
+   "label": "Torgul",
+   "target": "torgul-371b",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00038",
+   "x": 1968.0,
+   "y": 976.9,
+   "icon": "label",
+   "label": "Gornlakh",
+   "target": "gornlakh-acad",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00039",
+   "x": 1824.0,
+   "y": 769.0,
+   "icon": "label",
+   "label": "Cenizal",
+   "target": "cenizal-389c",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00040",
+   "x": 1608.0,
+   "y": 1060.0,
+   "icon": "village",
+   "label": "Aldea Alabada",
+   "target": "aldea-alabada-ee93"
+  },
+  {
+   "id": "p00041",
+   "x": 96.0,
+   "y": 935.3,
+   "icon": "poi",
+   "label": "Aldea de Sirénidos",
+   "target": "aldea-de-sirenidos-1ffe"
+  },
+  {
+   "id": "p00042",
+   "x": 1608.0,
+   "y": 561.2,
+   "icon": "poi",
+   "label": "Altar del Árbol Seco",
+   "target": "altar-del-arbol-seco-7aac"
+  },
+  {
+   "id": "p00043",
+   "x": 996.0,
+   "y": 831.4,
+   "icon": "poi",
+   "label": "Árbol Solo",
+   "target": "arbol-solo-3d8c"
+  },
+  {
+   "id": "p00044",
+   "x": 1536.0,
+   "y": 270.2,
+   "icon": "poi",
+   "label": "Bosque de las Hoces",
+   "target": "bosque-de-las-hoces-a615"
+  },
+  {
+   "id": "p00045",
+   "x": 1392.0,
+   "y": 602.8,
+   "icon": "poi",
+   "label": "Bosque de las Sombras",
+   "target": "bosque-de-las-sombras-2155"
+  },
+  {
+   "id": "p00046",
+   "x": 1572.0,
+   "y": 415.7,
+   "icon": "poi",
+   "label": "Bosque Hueco",
+   "target": "bosque-hueco-9b58"
+  },
+  {
+   "id": "p00047",
+   "x": 1500.0,
+   "y": 540.4,
+   "icon": "village",
+   "label": "Bosque Quieto",
+   "target": "bosque-quieto-9b9a"
+  },
+  {
+   "id": "p00048",
+   "x": 420.0,
+   "y": 1163.9,
+   "icon": "village",
+   "label": "Boya Roja",
+   "target": "boya-roja-98f2"
+  },
+  {
+   "id": "p00049",
+   "x": 2184.0,
+   "y": 353.3,
+   "icon": "village",
+   "label": "Brasa Menor",
+   "target": "brasa-menor-e9f5"
+  },
+  {
+   "id": "p00050",
+   "x": 1824.0,
+   "y": 1018.4,
+   "icon": "village",
+   "label": "Brasaverde",
+   "target": "brasaverde-d413"
+  },
+  {
+   "id": "p00051",
+   "x": 708.0,
+   "y": 1247.1,
+   "icon": "poi",
+   "label": "Cala de los Piratas",
+   "target": "cala-de-los-piratas-6d56"
+  },
+  {
+   "id": "p00052",
+   "x": 672.0,
+   "y": 1226.3,
+   "icon": "village",
+   "label": "Cala del Silencio",
+   "target": "cala-del-silencio-ba1f"
+  },
+  {
+   "id": "p00053",
+   "x": 888.0,
+   "y": 727.5,
+   "icon": "poi",
+   "label": "Camino Olvidado",
+   "target": "camino-olvidado-9c4b"
+  },
+  {
+   "id": "p00054",
+   "x": 1932.0,
+   "y": 1163.9,
+   "icon": "poi",
+   "label": "Campamento de los Sin Bandera",
+   "target": "campamento-de-los-sin-bandera-f556"
+  },
+  {
+   "id": "p00055",
+   "x": 1896.0,
+   "y": 1143.2,
+   "icon": "poi",
+   "label": "Cantera de Basalto Menor",
+   "target": "cantera-de-basalto-menor-b282"
+  },
+  {
+   "id": "p00056",
+   "x": 2292.0,
+   "y": 1080.8,
+   "icon": "poi",
+   "label": "Cantera de Basalto",
+   "target": "cantera-de-basalto-e592"
+  },
+  {
+   "id": "p00057",
+   "x": 1572.0,
+   "y": 1247.1,
+   "icon": "village",
+   "label": "Capilla del Cántaro",
+   "target": "capilla-del-cantaro-b87e"
+  },
+  {
+   "id": "p00058",
+   "x": 1176.0,
+   "y": 228.6,
+   "icon": "poi",
+   "label": "Casa de los Doce Rostros",
+   "target": "casa-de-los-doce-rostros-2fb7"
+  },
+  {
+   "id": "p00059",
+   "x": 1608.0,
+   "y": 685.9,
+   "icon": "village",
+   "label": "Cebadal",
+   "target": "cebadal-9749"
+  },
+  {
+   "id": "p00060",
+   "x": 2112.0,
+   "y": 478.0,
+   "icon": "poi",
+   "label": "Cementerio de Duelistas",
+   "target": "cementerio-de-duelistas-f4c5"
+  },
+  {
+   "id": "p00061",
+   "x": 816.0,
+   "y": 436.5,
+   "icon": "poi",
+   "label": "Cementerio de Nombres",
+   "target": "cementerio-de-nombres-52b2"
+  },
+  {
+   "id": "p00062",
+   "x": 1536.0,
+   "y": 976.9,
+   "icon": "poi",
+   "label": "Claro de las Esporas Blancas",
+   "target": "claro-de-las-esporas-blancas-5dfa"
+  },
+  {
+   "id": "p00063",
+   "x": 1932.0,
+   "y": 166.3,
+   "icon": "poi",
+   "label": "Colmillo del Norte",
+   "target": "colmillo-del-norte-40f6"
+  },
+  {
+   "id": "p00064",
+   "x": 1896.0,
+   "y": 685.9,
+   "icon": "village",
+   "label": "Corteza",
+   "target": "corteza-1547"
+  },
+  {
+   "id": "p00065",
+   "x": 1500.0,
+   "y": 665.1,
+   "icon": "cave",
+   "label": "Cueva de las Mil Raíces",
+   "target": "cueva-de-las-mil-raices-1c8b"
+  },
+  {
+   "id": "p00066",
+   "x": 1716.0,
+   "y": 540.4,
+   "icon": "cave",
+   "label": "Cueva de los Brotes Fugados",
+   "target": "cueva-de-los-brotes-fugados-7257"
+  },
+  {
+   "id": "p00067",
+   "x": 1968.0,
+   "y": 561.2,
+   "icon": "cave",
+   "label": "Cueva de los Desertores",
+   "target": "cueva-de-los-desertores-8561"
+  },
+  {
+   "id": "p00068",
+   "x": 1068.0,
+   "y": 124.7,
+   "icon": "cave",
+   "label": "Cueva de los Susurros",
+   "target": "cueva-de-los-susurros-84c9"
+  },
+  {
+   "id": "p00069",
+   "x": 2292.0,
+   "y": 1704.3,
+   "icon": "cave",
+   "label": "Cueva del Fin del Mundo",
+   "target": "cueva-del-fin-del-mundo-28f1"
+  },
+  {
+   "id": "p00070",
+   "x": 1932.0,
+   "y": 332.6,
+   "icon": "poi",
+   "label": "Cumbre del Yunque Viejo",
+   "target": "cumbre-del-yunque-viejo-0626"
+  },
+  {
+   "id": "p00071",
+   "x": 2040.0,
+   "y": 478.0,
+   "icon": "village",
+   "label": "Cuota Seca",
+   "target": "cuota-seca-4b7b"
+  },
+  {
+   "id": "p00072",
+   "x": 2148.0,
+   "y": 1163.9,
+   "icon": "poi",
+   "label": "Dunas de Ceniza",
+   "target": "dunas-de-ceniza-8855"
+  },
+  {
+   "id": "p00073",
+   "x": 1896.0,
+   "y": 1184.7,
+   "icon": "village",
+   "label": "Eco Menor",
+   "target": "eco-menor-1be9"
+  },
+  {
+   "id": "p00074",
+   "x": 1896.0,
+   "y": 228.6,
+   "icon": "poi",
+   "label": "El Árbol que Camina",
+   "target": "el-arbol-que-camina-92b2"
+  },
+  {
+   "id": "p00075",
+   "x": 1824.0,
+   "y": 561.2,
+   "icon": "ruin",
+   "label": "El Árbol Quemado",
+   "target": "el-arbol-quemado-f6c5"
+  },
+  {
+   "id": "p00076",
+   "x": 96.0,
+   "y": 1018.4,
+   "icon": "ruin",
+   "label": "El Arrecife de las Mil Velas",
+   "target": "el-arrecife-de-las-mil-velas-ade9"
+  },
+  {
+   "id": "p00077",
+   "x": 1644.0,
+   "y": 415.7,
+   "icon": "ruin",
+   "label": "El Claro de los Banquetes",
+   "target": "el-claro-de-los-banquetes-988d"
+  },
+  {
+   "id": "p00078",
+   "x": 1572.0,
+   "y": 706.7,
+   "icon": "village",
+   "label": "El Cobro",
+   "target": "el-cobro-e635"
+  },
+  {
+   "id": "p00079",
+   "x": 1932.0,
+   "y": 457.3,
+   "icon": "poi",
+   "label": "El Desfiladero Ciego",
+   "target": "el-desfiladero-ciego-e774"
+  },
+  {
+   "id": "p00080",
+   "x": 492.0,
+   "y": 207.8,
+   "icon": "poi",
+   "label": "El Hueso Viejo",
+   "target": "el-hueso-viejo-931a"
+  },
+  {
+   "id": "p00081",
+   "x": 1896.0,
+   "y": 270.2,
+   "icon": "poi",
+   "label": "El Ojo de Humo",
+   "target": "el-ojo-de-humo-0262"
+  },
+  {
+   "id": "p00082",
+   "x": 24.0,
+   "y": 519.6,
+   "icon": "poi",
+   "label": "El Ojo del Huracán",
+   "target": "el-ojo-del-huracan-b91a"
+  },
+  {
+   "id": "p00083",
+   "x": 960.0,
+   "y": 810.6,
+   "icon": "poi",
+   "label": "El Páramo de Plomo",
+   "target": "el-paramo-de-plomo-c5e8"
+  },
+  {
+   "id": "p00084",
+   "x": 1932.0,
+   "y": 540.4,
+   "icon": "poi",
+   "label": "El Paso del Yunque",
+   "target": "el-paso-del-yunque-c12e"
+  },
+  {
+   "id": "p00085",
+   "x": 2076.0,
+   "y": 332.6,
+   "icon": "ruin",
+   "label": "El Pozo Rojo",
+   "target": "el-pozo-rojo-5d78"
+  },
+  {
+   "id": "p00086",
+   "x": 2256.0,
+   "y": 436.5,
+   "icon": "poi",
+   "label": "El Volcán Mûgkhâr",
+   "target": "el-volcan-mugkhar-47b9"
+  },
+  {
+   "id": "p00087",
+   "x": 1968.0,
+   "y": 1184.7,
+   "icon": "poi",
+   "label": "El Yermo del Sur",
+   "target": "el-yermo-del-sur-5c26"
+  },
+  {
+   "id": "p00088",
+   "x": 1860.0,
+   "y": 1039.2,
+   "icon": "poi",
+   "label": "Escalera del Cénit",
+   "target": "escalera-del-cenit-ed16"
+  },
+  {
+   "id": "p00089",
+   "x": 492.0,
+   "y": 1247.1,
+   "icon": "lighthouse",
+   "label": "Faro de la Última Esperanza",
+   "target": "faro-de-la-ultima-esperanza-82fe"
+  },
+  {
+   "id": "p00090",
+   "x": 2292.0,
+   "y": 831.4,
+   "icon": "poi",
+   "label": "Fosa de Cenizas",
+   "target": "fosa-de-cenizas-2c16"
+  },
+  {
+   "id": "p00091",
+   "x": 2004.0,
+   "y": 831.4,
+   "icon": "poi",
+   "label": "Fosa de Lava Pequeña",
+   "target": "fosa-de-lava-pequena-1ffc"
+  },
+  {
+   "id": "p00092",
+   "x": 1608.0,
+   "y": 810.6,
+   "icon": "poi",
+   "label": "Frontera de Hierro",
+   "target": "frontera-de-hierro-630a"
+  },
+  {
+   "id": "p00093",
+   "x": 1464.0,
+   "y": 810.6,
+   "icon": "poi",
+   "label": "Frontera de Raíz",
+   "target": "frontera-de-raiz-0146"
+  },
+  {
+   "id": "p00094",
+   "x": 1464.0,
+   "y": 935.3,
+   "icon": "poi",
+   "label": "Fuente de las Lágrimas",
+   "target": "fuente-de-las-lagrimas-d509"
+  },
+  {
+   "id": "p00095",
+   "x": 1464.0,
+   "y": 1184.7,
+   "icon": "village",
+   "label": "Fuente Santa",
+   "target": "fuente-santa-2dde"
+  },
+  {
+   "id": "p00096",
+   "x": 1932.0,
+   "y": 207.8,
+   "icon": "poi",
+   "label": "Fuerte del Primer Muro",
+   "target": "fuerte-del-primer-muro-8a5e"
+  },
+  {
+   "id": "p00097",
+   "x": 1464.0,
+   "y": 685.9,
+   "icon": "poi",
+   "label": "Gigante de Ceniza (colina)",
+   "target": "gigante-de-ceniza-b387"
+  },
+  {
+   "id": "p00098",
+   "x": 1896.0,
+   "y": 561.2,
+   "icon": "poi",
+   "label": "Granja de Brotes",
+   "target": "granja-de-brotes-7f00"
+  },
+  {
+   "id": "p00099",
+   "x": 2148.0,
+   "y": 1080.8,
+   "icon": "city",
+   "label": "Gûddûn",
+   "target": "guddun-5fbc"
+  },
+  {
+   "id": "p00100",
+   "x": 1500.0,
+   "y": 166.3,
+   "icon": "village",
+   "label": "Gulmenor",
+   "target": "gulmenor-e32e"
+  },
+  {
+   "id": "p00101",
+   "x": 1104.0,
+   "y": 436.5,
+   "icon": "village",
+   "label": "Hessim",
+   "target": "hessim-09ca"
+  },
+  {
+   "id": "p00102",
+   "x": 1860.0,
+   "y": 706.7,
+   "icon": "village",
+   "label": "Hongal",
+   "target": "hongal-1a6c"
+  },
+  {
+   "id": "p00103",
+   "x": 2004.0,
+   "y": 748.2,
+   "icon": "village",
+   "label": "Hongo Alto",
+   "target": "hongo-alto-b429"
+  },
+  {
+   "id": "p00104",
+   "x": 2292.0,
+   "y": 706.7,
+   "icon": "village",
+   "label": "Hornillo",
+   "target": "hornillo-0bd8"
+  },
+  {
+   "id": "p00105",
+   "x": 96.0,
+   "y": 769.0,
+   "icon": "ruin",
+   "label": "Isla de los Faros Apagados",
+   "target": "isla-de-los-faros-apagados-5d9d"
+  },
+  {
+   "id": "p00106",
+   "x": 60.0,
+   "y": 1080.8,
+   "icon": "poi",
+   "label": "Isla Náufraga",
+   "target": "isla-naufraga-4a04"
+  },
+  {
+   "id": "p00107",
+   "x": 528.0,
+   "y": 1267.9,
+   "icon": "poi",
+   "label": "Isla Pagaré Menor",
+   "target": "isla-pagare-menor-472a"
+  },
+  {
+   "id": "p00108",
+   "x": 2292.0,
+   "y": 457.3,
+   "icon": "city",
+   "label": "Kûrgdûn",
+   "target": "kurgdun-da88"
+  },
+  {
+   "id": "p00109",
+   "x": 1104.0,
+   "y": 270.2,
+   "icon": "ruin",
+   "label": "La Biblioteca Ciega",
+   "target": "la-biblioteca-ciega-0070"
+  },
+  {
+   "id": "p00110",
+   "x": 672.0,
+   "y": 727.5,
+   "icon": "poi",
+   "label": "La Bolsa de Mareas",
+   "target": "la-bolsa-de-mareas-8a91"
+  },
+  {
+   "id": "p00111",
+   "x": 2220.0,
+   "y": 956.1,
+   "icon": "village",
+   "label": "La Campanita",
+   "target": "la-campanita-0847"
+  },
+  {
+   "id": "p00112",
+   "x": 1644.0,
+   "y": 124.7,
+   "icon": "ruin",
+   "label": "La Casa de Savia (ruinas)",
+   "target": "la-casa-de-savia-ruinas-eee3"
+  },
+  {
+   "id": "p00113",
+   "x": 996.0,
+   "y": 873.0,
+   "icon": "dungeon",
+   "label": "La Casa Vael",
+   "target": "la-casa-vael-45a6"
+  },
+  {
+   "id": "p00114",
+   "x": 1464.0,
+   "y": 436.5,
+   "icon": "ruin",
+   "label": "La Ciénaga de las Esporas",
+   "target": "la-cienaga-de-las-esporas-88e0"
+  },
+  {
+   "id": "p00115",
+   "x": 924.0,
+   "y": 748.2,
+   "icon": "poi",
+   "label": "La Colina de los Mil Sellos",
+   "target": "la-colina-de-los-mil-sellos-5f0c"
+  },
+  {
+   "id": "p00116",
+   "x": 924.0,
+   "y": 582.0,
+   "icon": "ruin",
+   "label": "La Cripta del Primer Máscara",
+   "target": "la-cripta-del-primer-mascara-1dda"
+  },
+  {
+   "id": "p00117",
+   "x": 240.0,
+   "y": 62.4,
+   "icon": "poi",
+   "label": "La Escarcha",
+   "target": "la-escarcha-6005"
+  },
+  {
+   "id": "p00118",
+   "x": 96.0,
+   "y": 810.6,
+   "icon": "ruin",
+   "label": "La Fosa de Tāmtim",
+   "target": "la-fosa-de-tamtim-bbc0"
+  },
+  {
+   "id": "p00119",
+   "x": 60.0,
+   "y": 1122.4,
+   "icon": "ruin",
+   "label": "La Guarida del Leviatán",
+   "target": "la-guarida-del-leviatan-bc59"
+  },
+  {
+   "id": "p00120",
+   "x": 1464.0,
+   "y": 602.8,
+   "icon": "poi",
+   "label": "La Llanura de las Plumas",
+   "target": "la-llanura-de-las-plumas-bdc5"
+  },
+  {
+   "id": "p00121",
+   "x": 2292.0,
+   "y": 956.1,
+   "icon": "ruin",
+   "label": "La Mano de Hierro",
+   "target": "la-mano-de-hierro-a13d"
+  },
+  {
+   "id": "p00122",
+   "x": 1716.0,
+   "y": 415.7,
+   "icon": "dungeon",
+   "label": "La Mesa Mayor",
+   "target": "la-mesa-mayor-d378"
+  },
+  {
+   "id": "p00123",
+   "x": 2040.0,
+   "y": 1143.2,
+   "icon": "ruin",
+   "label": "La Mina Abandonada",
+   "target": "la-mina-abandonada-bc54"
+  },
+  {
+   "id": "p00124",
+   "x": 2076.0,
+   "y": 291.0,
+   "icon": "dungeon",
+   "label": "La Mina de Kûrg",
+   "target": "la-mina-de-kurg-149e"
+  },
+  {
+   "id": "p00125",
+   "x": 1500.0,
+   "y": 1039.2,
+   "icon": "poi",
+   "label": "La Puerta del Alba",
+   "target": "la-puerta-del-alba-e2ea"
+  },
+  {
+   "id": "p00126",
+   "x": 2040.0,
+   "y": 1060.0,
+   "icon": "village",
+   "label": "La Raíz Partida",
+   "target": "la-raiz-partida-094a"
+  },
+  {
+   "id": "p00127",
+   "x": 1428.0,
+   "y": 415.7,
+   "icon": "ruin",
+   "label": "La Torre del Correo Negro",
+   "target": "la-torre-del-correo-negro-3360"
+  },
+  {
+   "id": "p00128",
+   "x": 960.0,
+   "y": 769.0,
+   "icon": "ruin",
+   "label": "La Torre del Hierro Frío",
+   "target": "la-torre-del-hierro-frio-8bdf"
+  },
+  {
+   "id": "p00129",
+   "x": 1644.0,
+   "y": 1039.2,
+   "icon": "ruin",
+   "label": "La Torre Rota",
+   "target": "la-torre-rota-9d17"
+  },
+  {
+   "id": "p00130",
+   "x": 1500.0,
+   "y": 1122.4,
+   "icon": "poi",
+   "label": "Lago de la Fe",
+   "target": "lago-de-la-fe-fd64"
+  },
+  {
+   "id": "p00131",
+   "x": 1464.0,
+   "y": 394.9,
+   "icon": "poi",
+   "label": "Lago de la Niebla",
+   "target": "lago-de-la-niebla-17e9"
+  },
+  {
+   "id": "p00132",
+   "x": 1464.0,
+   "y": 270.2,
+   "icon": "poi",
+   "label": "Lago de Lodo",
+   "target": "lago-de-lodo-8655"
+  },
+  {
+   "id": "p00133",
+   "x": 1428.0,
+   "y": 1122.4,
+   "icon": "poi",
+   "label": "Lago Espejo",
+   "target": "lago-espejo-9474"
+  },
+  {
+   "id": "p00134",
+   "x": 1464.0,
+   "y": 852.2,
+   "icon": "village",
+   "label": "Los Cuatro Cantos",
+   "target": "los-cuatro-cantos-d9b6"
+  },
+  {
+   "id": "p00135",
+   "x": 240.0,
+   "y": 145.5,
+   "icon": "poi",
+   "label": "Los Pelajes",
+   "target": "los-pelajes-68b3"
+  },
+  {
+   "id": "p00136",
+   "x": 1176.0,
+   "y": 436.5,
+   "icon": "poi",
+   "label": "Mansión de los Espejos Opacos",
+   "target": "mansion-de-los-espejos-opacos-1ae5"
+  },
+  {
+   "id": "p00137",
+   "x": 96.0,
+   "y": 976.9,
+   "icon": "poi",
+   "label": "Mar Hondo (mar)",
+   "target": "mar-hondo-45e3"
+  },
+  {
+   "id": "p00138",
+   "x": 1500.0,
+   "y": 956.1,
+   "icon": "village",
+   "label": "Mesa Chica",
+   "target": "mesa-chica-72c5"
+  },
+  {
+   "id": "p00139",
+   "x": 1716.0,
+   "y": 1039.2,
+   "icon": "village",
+   "label": "Misericordia",
+   "target": "misericordia-2085"
+  },
+  {
+   "id": "p00140",
+   "x": 996.0,
+   "y": 873.0,
+   "icon": "village",
+   "label": "Muelle Torcido",
+   "target": "muelle-torcido-d90a"
+  },
+  {
+   "id": "p00141",
+   "x": 1068.0,
+   "y": 665.1,
+   "icon": "poi",
+   "label": "Muro de los Delatores",
+   "target": "muro-de-los-delatores-5fc8"
+  },
+  {
+   "id": "p00142",
+   "x": 1464.0,
+   "y": 561.2,
+   "icon": "village",
+   "label": "Neblina",
+   "target": "neblina-aa25"
+  },
+  {
+   "id": "p00143",
+   "x": 1716.0,
+   "y": 374.1,
+   "icon": "city",
+   "label": "Nekkral",
+   "target": "nekkral-e6e8"
+  },
+  {
+   "id": "p00144",
+   "x": 1788.0,
+   "y": 1039.2,
+   "icon": "village",
+   "label": "Peña Blanca",
+   "target": "pena-blanca-d2e6"
+  },
+  {
+   "id": "p00145",
+   "x": 2112.0,
+   "y": 727.5,
+   "icon": "village",
+   "label": "Pico Herrumbre",
+   "target": "pico-herrumbre-4985"
+  },
+  {
+   "id": "p00146",
+   "x": 672.0,
+   "y": 976.9,
+   "icon": "village",
+   "label": "Playa Hueca",
+   "target": "playa-hueca-328b"
+  },
+  {
+   "id": "p00147",
+   "x": 2256.0,
+   "y": 1101.6,
+   "icon": "village",
+   "label": "Polvo Rojo",
+   "target": "polvo-rojo-dcbe"
+  },
+  {
+   "id": "p00148",
+   "x": 816.0,
+   "y": 602.8,
+   "icon": "village",
+   "label": "Pozo Gris",
+   "target": "pozo-gris-0d9f"
+  },
+  {
+   "id": "p00149",
+   "x": 1248.0,
+   "y": 935.3,
+   "icon": "village",
+   "label": "Pozo Salado",
+   "target": "pozo-salado-38e1"
+  },
+  {
+   "id": "p00150",
+   "x": 2220.0,
+   "y": 457.3,
+   "icon": "poi",
+   "label": "Puente de las Mil Cadenas",
+   "target": "puente-de-las-mil-cadenas-7cae"
+  },
+  {
+   "id": "p00151",
+   "x": 420.0,
+   "y": 498.8,
+   "icon": "village",
+   "label": "Puerto Nabû",
+   "target": "puerto-nabu-31c4"
+  },
+  {
+   "id": "p00152",
+   "x": 888.0,
+   "y": 1184.7,
+   "icon": "village",
+   "label": "Rada de las Ánimas",
+   "target": "rada-de-las-animas-9d19"
+  },
+  {
+   "id": "p00153",
+   "x": 1644.0,
+   "y": 249.4,
+   "icon": "village",
+   "label": "Raíz Chica",
+   "target": "raiz-chica-de00"
+  },
+  {
+   "id": "p00154",
+   "x": 2112.0,
+   "y": 602.8,
+   "icon": "poi",
+   "label": "Río de Lava Pequeña",
+   "target": "rio-de-lava-pequena-2eaa"
+  },
+  {
+   "id": "p00155",
+   "x": 1644.0,
+   "y": 1080.8,
+   "icon": "ruin",
+   "label": "Ruinas de la Primera Puerta",
+   "target": "ruinas-de-la-primera-puerta-8b22"
+  },
+  {
+   "id": "p00156",
+   "x": 240.0,
+   "y": 228.6,
+   "icon": "ruin",
+   "label": "Ruinas del Alba Antigua",
+   "target": "ruinas-del-alba-antigua-cf97"
+  },
+  {
+   "id": "p00157",
+   "x": 1464.0,
+   "y": 228.6,
+   "icon": "ruin",
+   "label": "Ruinas del Observatorio",
+   "target": "ruinas-del-observatorio-c2bf"
+  },
+  {
+   "id": "p00158",
+   "x": 672.0,
+   "y": 644.3,
+   "icon": "village",
+   "label": "Salinas Chicas",
+   "target": "salinas-chicas-4e0c"
+  },
+  {
+   "id": "p00159",
+   "x": 924.0,
+   "y": 706.7,
+   "icon": "poi",
+   "label": "Santuario del Alba Antiguo",
+   "target": "santuario-del-alba-antiguo-df0e"
+  },
+  {
+   "id": "p00160",
+   "x": 1896.0,
+   "y": 145.5,
+   "icon": "village",
+   "label": "Savia Alta",
+   "target": "savia-alta-e4e1"
+  },
+  {
+   "id": "p00161",
+   "x": 1320.0,
+   "y": 145.5,
+   "icon": "village",
+   "label": "Ssaru",
+   "target": "ssaru-591f"
+  },
+  {
+   "id": "p00162",
+   "x": 1392.0,
+   "y": 727.5,
+   "icon": "village",
+   "label": "Ssethem",
+   "target": "ssethem-064b"
+  },
+  {
+   "id": "p00163",
+   "x": 564.0,
+   "y": 291.0,
+   "icon": "village",
+   "label": "Ssilvi",
+   "target": "ssilvi-10f8"
+  },
+  {
+   "id": "p00164",
+   "x": 888.0,
+   "y": 270.2,
+   "icon": "village",
+   "label": "Ssivel",
+   "target": "ssivel-5faa"
+  },
+  {
+   "id": "p00165",
+   "x": 744.0,
+   "y": 602.8,
+   "icon": "village",
+   "label": "Ssorra Baja",
+   "target": "ssorra-baja-e0cc"
+  },
+  {
+   "id": "p00166",
+   "x": 1788.0,
+   "y": 540.4,
+   "icon": "village",
+   "label": "Tierra Blanda",
+   "target": "tierra-blanda-0bcc"
+  },
+  {
+   "id": "p00167",
+   "x": 1896.0,
+   "y": 1018.4,
+   "icon": "village",
+   "label": "Tierra de Nadie",
+   "target": "tierra-de-nadie-d04d"
+  },
+  {
+   "id": "p00168",
+   "x": 2040.0,
+   "y": 810.6,
+   "icon": "village",
+   "label": "Tres Fraguas",
+   "target": "tres-fraguas-7b8b"
+  },
+  {
+   "id": "p00169",
+   "x": 1428.0,
+   "y": 748.2,
+   "icon": "poi",
+   "label": "Tumba del Primer Ángel",
+   "target": "tumba-del-primer-angel-df0b"
+  },
+  {
+   "id": "p00170",
+   "x": 2184.0,
+   "y": 602.8,
+   "icon": "village",
+   "label": "Vado de Cadenas",
+   "target": "vado-de-cadenas-7a4d"
+  },
+  {
+   "id": "p00171",
+   "x": 2184.0,
+   "y": 478.0,
+   "icon": "poi",
+   "label": "Valle de las Mil Chimeneas",
+   "target": "valle-de-las-mil-chimeneas-d3c5"
+  },
+  {
+   "id": "p00172",
+   "x": 996.0,
+   "y": 789.8,
+   "icon": "poi",
+   "label": "Valle de los Suspiros",
+   "target": "valle-de-los-suspiros-248a"
+  },
+  {
+   "id": "p00173",
+   "x": 1536.0,
+   "y": 561.2,
+   "icon": "dungeon",
+   "label": "Vekhlakh",
+   "target": "vekhlakh-c0b8"
+  },
+  {
+   "id": "p00174",
+   "x": 1392.0,
+   "y": 1101.6,
+   "icon": "village",
+   "label": "Villa Silente",
+   "target": "villa-silente-4393"
+  },
+  {
+   "id": "p00175",
+   "x": 1500.0,
+   "y": 1163.9,
+   "icon": "poi",
+   "label": "Vitral de las Mil Lágrimas",
+   "target": "vitral-de-las-mil-lagrimas-8552"
+  },
+  {
+   "id": "p00176",
+   "x": 1644.0,
+   "y": 706.7,
+   "icon": "city",
+   "label": "Zilkral",
+   "target": "zilkral-0f12"
+  },
+  {
+   "id": "p00177",
+   "x": 167.3,
+   "y": 832.2,
+   "icon": "label",
+   "label": "MAR HONDO",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00178",
+   "x": 870.0,
+   "y": 1380.9,
+   "icon": "label",
+   "label": "MAR DE SAL",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00179",
+   "x": 1296.2,
+   "y": 347.5,
+   "icon": "label",
+   "label": "MAR DE LA NIEBLA",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00180",
+   "x": 1695.6,
+   "y": 914.5,
+   "icon": "label",
+   "label": "MAR QUIETO",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00181",
+   "x": 2041.2,
+   "y": 951.1,
+   "icon": "label",
+   "label": "MAR CENIZO",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00182",
+   "x": 1849.2,
+   "y": 1623.3,
+   "icon": "label",
+   "label": "MAR BERMEJO",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00183",
+   "x": 2244.7,
+   "y": 1440.4,
+   "icon": "label",
+   "label": "GOLFO DORADO",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00184",
+   "x": 1158.0,
+   "y": 41.2,
+   "icon": "label",
+   "label": "MAR DE HIELO",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00185",
+   "x": 520.6,
+   "y": 1335.2,
+   "icon": "label",
+   "label": "Estrecho de la Puerta",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00186",
+   "x": 1553.5,
+   "y": 1079.1,
+   "icon": "label",
+   "label": "Las Dos Orillas",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00187",
+   "x": 562.8,
+   "y": 708.8,
+   "icon": "label",
+   "label": "LA MAREA",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00188",
+   "x": 1004.4,
+   "y": 297.2,
+   "icon": "label",
+   "label": "LA SOMBRA",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00189",
+   "x": 1638.0,
+   "y": 996.8,
+   "icon": "label",
+   "label": "EL ORO",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00190",
+   "x": 2225.5,
+   "y": 754.5,
+   "icon": "label",
+   "label": "LA FORJA",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00191",
+   "x": 1714.8,
+   "y": 205.8,
+   "icon": "label",
+   "label": "LA PODREDUMBRE",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00192",
+   "x": 1872.2,
+   "y": 1111.1,
+   "icon": "label",
+   "label": "LAS MARCAS ROTAS",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00193",
+   "x": 2079.6,
+   "y": 1294.0,
+   "icon": "label",
+   "label": "LAS ARENAS (por definir)",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00194",
+   "x": 370.8,
+   "y": 182.9,
+   "icon": "label",
+   "label": "ESCARCHA",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00195",
+   "x": 1119.6,
+   "y": 813.9,
+   "icon": "label",
+   "label": "LAS MIL PUERTAS",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00196",
+   "x": 1972.1,
+   "y": 548.7,
+   "icon": "label",
+   "label": "LOS COLMILLOS",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00197",
+   "x": 735.6,
+   "y": 969.4,
+   "icon": "label",
+   "label": "TIERRA BAJA",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00198",
+   "x": 966.0,
+   "y": 1609.6,
+   "icon": "label",
+   "label": "TIERRAS DEL SUR",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00199",
+   "x": 2118.0,
+   "y": 1234.6,
+   "icon": "label",
+   "label": "Paso de las Arenas",
+   "color": "#ffffff"
+  },
+  {
+   "id": "p00200",
+   "x": 1004.4,
+   "y": 1902.2,
+   "icon": "label",
+   "label": "MAR DEL SUR",
+   "color": "#ffffff"
+  }
+ ],
+ "tokens": [],
+ "strokes": [
+  {
+   "color": "#fff3b0",
+   "width": 3,
+   "points": [
+    [
+     620.4,
+     1316.9
+    ],
+    [
+     774.0,
+     1348.9
+    ],
+    [
+     927.6,
+     1362.6
+    ],
+    [
+     1042.8,
+     1417.5
+    ],
+    [
+     1158.0,
+     1490.7
+    ],
+    [
+     1273.2,
+     1509.0
+    ],
+    [
+     1388.4,
+     1472.4
+    ],
+    [
+     1542.0,
+     1426.7
+    ],
+    [
+     1695.6,
+     1399.2
+    ],
+    [
+     1810.8,
+     1353.5
+    ]
+   ]
+  },
+  {
+   "color": "#fff3b0",
+   "width": 3,
+   "points": [
+    [
+     1158.0,
+     1490.7
+    ],
+    [
+     1273.2,
+     1353.5
+    ],
+    [
+     1296.2,
+     1188.9
+    ],
+    [
+     1303.9,
+     1006.0
+    ],
+    [
+     1288.6,
+     928.2
+    ]
+   ]
+  },
+  {
+   "color": "#fff3b0",
+   "width": 3,
+   "points": [
+    [
+     436.1,
+     1211.7
+    ],
+    [
+     313.2,
+     1161.4
+    ],
+    [
+     198.0,
+     1088.3
+    ],
+    [
+     159.6,
+     1051.7
+    ]
+   ]
+  },
+  {
+   "color": "#fff3b0",
+   "width": 3,
+   "points": [
+    [
+     520.6,
+     1335.2
+    ],
+    [
+     351.6,
+     1257.5
+    ],
+    [
+     336.2,
+     1097.4
+    ],
+    [
+     328.6,
+     777.3
+    ],
+    [
+     367.0,
+     503.0
+    ],
+    [
+     466.8,
+     347.5
+    ],
+    [
+     543.6,
+     228.6
+    ],
+    [
+     605.0,
+     137.2
+    ],
+    [
+     927.6,
+     73.2
+    ],
+    [
+     1250.2,
+     82.3
+    ],
+    [
+     1265.5,
+     182.9
+    ],
+    [
+     1288.6,
+     320.1
+    ],
+    [
+     1280.9,
+     480.1
+    ]
+   ]
+  },
+  {
+   "color": "#fff3b0",
+   "width": 3,
+   "points": [
+    [
+     1557.4,
+     1188.9
+    ],
+    [
+     1553.5,
+     1079.1
+    ],
+    [
+     1580.4,
+     969.4
+    ],
+    [
+     1695.6,
+     923.7
+    ],
+    [
+     1772.4,
+     896.2
+    ]
+   ]
+  },
+  {
+   "color": "#fff3b0",
+   "width": 3,
+   "points": [
+    [
+     1833.8,
+     1335.2
+    ],
+    [
+     1849.2,
+     1417.5
+    ],
+    [
+     1856.9,
+     1509.0
+    ],
+    [
+     1845.4,
+     1691.9
+    ],
+    [
+     1833.8,
+     1819.9
+    ]
+   ]
+  }
+ ],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "image_size": [
+  2460,
+  2017
+ ],
+ "hex": {
+  "style": "classic",
+  "cols": 68,
+  "rows": 48,
+  "size": 24.0,
+  "tiles": "../Tiles",
+  "cells": [
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~i.W~i.ihiMi.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~iMi.i.i.i.ihizi.W~W~W~W~W~W~W~W~W~izW~izW~W~W~iAW~i.W~W~W~W~W~i.W~i.W~i.i.izW~dRdFdFdtdFW~dFW~rMrMrMW~r.W~r.W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~i.ihihi.i.ihiMW~W~W~W~W~izW~izihi.izi.i.izihi.i.ihi.i.W~W~ivi.i.i.izdvi.dFdFdFd.dFdFdFdFdwdvrMrhrMrMrMrMrVrhrhW~W~W~W~W~W~",
+   "W~W~W~W~W~W~i.ihi.i.i.i.ihi.W~W~W~i.i.izi.i.i.izi.i.ihizi.ihizi.i.W~W~W~W~W~i.izi.dFdtdwdFdtdFdwdtdFdFdFdFrMrMrMrMrMrMr.rVrMrCrMW~W~W~W~",
+   "W~W~W~W~W~W~W~i.iMi.izi.i.W~W~W~W~i.ihi.i.iCihi.i.i.ihi.i.i.izi.izW~W~W~W~W~i.i.iRdFdFdwdFdvdwdFdwdFdFdFdwrhrMrMr.rMr.rMr.r.rVrhW~W~W~W~",
+   "W~W~W~g.W~W~W~W~izizi.i.izW~W~iviFi.iFizi.iFi.i.ivi.ihizi.iFiRizW~W~W~W~W~W~W~W~dwdFdFdxdFdFdxd.dFdFdFdvrhrhrMrMr.rvrMr.rKrhrVrVr.W~W~W~",
+   "W~W~g.W~W~W~W~W~W~izi.W~W~W~W~iFizihizi.i.i.i.ioi.ioiFizi.i.iFizW~W~W~W~W~W~W~W~i.dFdwdFdFdFdwdFdFdFdFdFdFrMrhrMrhrRr.r.rMr.r.rMrMrMW~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~i.iFi.i.ihiFi.ihizioi.ioi.i.ihi.i.izW~W~W~W~W~W~W~W~iFdFdFdFd.d.dCdCdFdFdtdFdFrhrMrhrMrMrVrVrvrMrVrhrVrMW~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~gtg.ghgFihi.i.iTizi.i.i.i.iFizi.i.ihi.W~W~W~W~W~W~W~iRiFdwdvdxdFdRdFdKdwdFdFdFdFrMrMrhrhr.r.rVr.rVrMrMrVr.W~W~",
+   "W~W~W~W~W~W~W~g.W~W~W~g.gCg.gtg.i.i.i.iFi.ihi.iFi.i.iziCi.iziviFi.W~W~W~W~W~W~iKdRdtdFdFdFdFdFdFdFdwdFdwdFrMrMrhrhr.rMrMr.rVrVrCrhW~W~W~",
+   "W~W~W~W~W~W~g.g.W~W~W~gvg.g.ghg.izi.i.i.iFiziFi.iziFihi.ihi.i.iFihW~W~W~W~W~i.ihdwd.dFdFdwdwdFdFd.dFdvd.dwrMrMrhrvr.rMrMr.rVrVrMrVrMW~W~",
+   "W~W~W~W~W~W~g.g.W~W~W~gFg.gagtg.g.i.iFi.i.ihizi.iFi.i.izihiziFi.i.i.W~W~W~iFiFihizdvd.dFdwdadwdAdFdvdFdFdFrMrMrMrMrMr.r.rCrMr.r.rMrMW~W~",
+   "W~W~g.g.W~W~g.g.g.W~W~gFg.gtgtgtgtg.g.gti.izi.i.iziRihihihiFivi.i.i.i.iFihizivi.ivdwdKdFdtd.dwdwdwdwdRdFdFdxrArhr.rMr.rMrhrMrMr.rVrhW~W~",
+   "W~W~g.W~W~W~g.g.W~W~W~gtgFg.g.gFg.gtgFgFivi.ivghi.i.iFi.ihi.i.ihiKi.izizihi.i.i.i.izdwdxdFdtdtdtdFdCdxdtd.d.dtrMrMrMrMrVrvrMrMrMrMrMW~W~",
+   "W~W~W~W~W~W~g.g.W~W~W~g.gFgtgtg.g.g.gvgFgFghizg.i.iFi.izihiziFizi.izi.iFi.izi.iFi.dAdFdxdxdFdFd.dFdFdwd.dFrMrMrMrMr.rMrCrVrMr.rMrVW~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~g.gFgFgFg.gFgFgFgFgFgtgtg.garhi.rMr.rMrhrCi.i.i.izi.iFizizi.f.fhfvdvdCdFfxf.f.dFdvdvf.rMrMrMrMr.rhrMrMrhrvrMW~W~W~",
+   "W~W~W~W~W~g.g.W~W~W~gtgtgtgFgFgtgFgFg.gtg.gFg.g.rMrMrMrMrMrMrhr.rMrMrMrMiFizivi.f.fxf.f.f.f.fxf.fhf.fxf.f.fxfxfvrMrhrvr.rMrMr.rMrMW~W~W~",
+   "W~W~W~W~W~W~g.W~W~W~g.gvgtgtgtg.g.g.g.g.gFgFgFgagFghrRr.rorhrMrhrMrMrhrMrhrhrMfxfxfxfhfxf.f.f.f.fxf.fvf.fxfxf.f.rMrCrMrMrMrVrMrhrMr.W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~g.gtg.gFg.gFg.g.gFgtgFgFg.gaghrhrMror.rMrMrMrhr.rMrMrMrMshf.fxf.W~f.W~f.W~W~W~W~f.f.fhf.f.rvW~rMr.rVr.rhrMrMW~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~g.g.gFg.g.g.gtgFg.g.gFgtgFg.gtg.gvgarMrMrMr.rMrMgKrMs.rhstsvf.fhW~W~W~W~W~W~W~W~W~f.fxf.W~W~W~r.rMrMr.rVrMrMW~W~W~",
+   "W~W~W~W~W~W~g.g.W~W~W~gwghgFgFg.gFgtg.gFgtgtg.ghghg.gFg.gag.gFrhrMrMr.W~W~sas.sCs.f.f.W~W~W~W~W~W~W~W~W~f.f.fxW~W~W~W~rMrhrhr.r.rMW~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~gwg.gaghg.gFgtg.g.g.gFg.g.g.gFgtg.ghghgaghgtrhrMgvW~W~W~s.s.s.fvfhW~W~W~W~W~W~W~W~W~fhf.f.W~W~W~W~rCrMrvrhrRrMW~W~W~",
+   "W~W~W~W~W~g.W~W~W~W~W~gCgFgtgagtgtg.gvgtgFg.ghgtgFg.g.g.gagaghg.gFgFW~W~W~W~s.sashstf.W~W~W~W~W~W~W~W~f.fxf.fvW~W~W~W~rhr.r.r.rMr.W~W~W~",
+   "W~W~W~g.g.g.W~W~W~W~W~gFrhr.g.g.gtg.ghrMgag.gtgFghgtgFghgtghgag.gtgFW~W~W~W~sCsts.sPW~W~shfRW~svW~svfvs.fvfxfxW~W~W~rMrhrhr.rhrMr.W~W~W~",
+   "W~W~W~g.g.g.W~W~W~W~W~garhrhr.r.r.rhrMrMrMrMrMg.ghgCg.W~W~W~g.rMg.g.W~W~W~W~sts.s.sCW~W~svsRs.s.sTs.shsaf.fxfxf.fvr.rMrCrhrMrMrhW~W~W~W~",
+   "W~W~W~W~g.W~W~W~W~W~W~g.r.rhrhrhrhrhrMrhrhg.ghg.gFW~W~W~W~W~ghrMg.gtW~W~W~W~svs.sasaW~W~svs.sCshshshsas.fxf.fxfxfxrMrhr.rMrMrvW~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~gvr.rhr.rMr.r.r.rhrhrMghgag.W~W~W~W~W~W~rhghgtW~W~W~W~W~sCs.saW~W~W~W~s.W~shshshsvfxfxfxf.fRrMr.rMW~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~rCr.rhrhr.rhrMrhrhrhrhgvgvW~W~g.W~W~W~W~ghg.g.W~W~W~W~W~svs.s.W~W~W~W~W~W~W~s.s.svW~fxW~f.W~rMW~W~W~W~W~W~W~W~W~",
+   "W~W~g.g.W~W~W~W~W~W~W~W~W~gTrhrMr.rCrvr.rMghrhW~W~W~g.g.W~W~W~W~rMghg.W~W~W~W~W~W~sas.svW~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~gtg.ghW~W~W~W~W~W~W~W~W~gCg.W~W~W~W~W~gtgtW~W~W~W~W~W~W~s.W~W~W~W~W~g.g.W~gaW~s.s.s.W~s.W~s.s.shW~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~g.W~W~W~W~W~W~W~W~W~W~W~ghW~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~gagashs.s.shshs.stshs.s.s.W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~g.W~W~W~W~g.W~W~W~W~W~W~g.gas.shs.s.shs.s.s.shs.s.s.W~W~W~",
+   "W~W~g.W~W~W~W~W~W~W~W~s.W~shs.s.shshs.shW~W~W~s.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~s.g.shshstsMs.shs.s.s.s.W~W~W~W~W~",
+   "W~W~g.W~W~W~W~W~W~sFstsMs.sts.stsFsFsMshs.stszs.shs.W~W~W~W~W~W~W~g.g.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~sMgas.sMsoststs.s.s.sMW~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~s.sas.szszsts.saszshg.szs.s.s.s.szstszszs.shshW~W~W~W~W~W~W~W~W~W~W~W~W~shW~shsoshszsFs.W~s.shstshsts.shshshW~W~W~W~W~W~W~",
+   "W~W~W~W~W~s.szs.stgFshgtg.g.gtg.gtg.g.shgFshs.shs.soshsMsMsts.s.W~W~W~W~W~W~W~shW~rMs.rMrhshsMszszshW~W~shshshs.shs.s.s.shW~W~W~W~W~W~W~",
+   "W~W~W~W~shshs.s.stshsas.s.shg.gFsFs.szsts.shszstszs.s.s.shsosFsMW~W~W~s.W~rMshrMrhrMrMrMrMrhshs.s.W~W~W~s.s.s.s.s.s.s.shs.shW~W~W~W~W~W~",
+   "W~W~W~W~W~W~sMsFszshszsFszsts.stshs.s.sMsMs.s.shsMszs.szsoszszs.shshsMshsFs.rhstrMs.rhshs.s.shs.sFs.W~W~W~s.s.shs.s.s.s.s.s.shshW~W~W~W~",
+   "W~W~W~W~W~W~W~W~shshsMshszsMsososzshs.s.stsMstsFs.s.s.s.shsFshszshs.szszsFs.shs.s.sMs.shs.s.s.s.s.W~W~W~W~W~shsMs.s.s.s.stshsMsMshW~W~W~",
+   "W~W~W~W~W~W~W~W~szW~W~W~W~W~szsFshsFs.shshsMsMs.szstsMszs.shsts.shshs.s.s.s.s.sFsMshsFs.szs.s.sFW~W~W~W~W~W~W~sMs.s.s.sMs.s.stsAs.W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~s.s.shW~stW~s.s.sMW~W~W~shW~shW~s.W~s.s.s.W~sMW~szW~W~W~W~W~W~W~W~W~W~W~s.s.s.s.s.W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~s.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~g.W~W~W~W~W~W~W~W~sFsMshW~W~W~W~W~W~W~W~W~W~g.g.W~W~W~W~W~W~W~W~W~W~g.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~g.g.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~g.g.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~g.W~W~W~g.g.W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~g.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~g.g.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~g.W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~",
+   "W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~W~"
+  ],
+  "zones": [
+   {
+    "id": "mahirum",
+    "name": "Mahirum — La Marea",
+    "color": "#1f9d94",
+    "entity": "mahirum-a92b",
+    "levels": [
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "11000000000000000000000000000000000000000000000000000000000000000000",
+     "11110000000000000000000000000000000000000000000000000000000000000000",
+     "11111100000000000000000000000000000000000000000000000000000000000000",
+     "11111111000000000000000000000000000000000000000000000000000000000000",
+     "11111111110000000000000000000000000000000000000000000000000000000000",
+     "11111111111100000000000000000000000000000000000000000000000000000000",
+     "11111111111222000000000000000000000000000000000000000000000000000000",
+     "11111111122223333000000000000000000000000000000000000000000000000000",
+     "11111111122333330000000000000000000000000000000000000000000000000000",
+     "11111111122333330000000000000000000000000000000000000000000000000000",
+     "11111111122333333000000000000000000000000000000000000000000000000000",
+     "11112211122333333333000000000000000000000000000000000000000000000000",
+     "11122211222333333333000300000000000000000000000000000000000000000000",
+     "11222211222333333333330300000000000000000000000000000000000000000000",
+     "11222222222333333333333332000000000000000000000000000000000000000000",
+     "11222112223333333333333322020000000000000000000000000000000000000000",
+     "11222212223333333333333333222200000200000000000000000000000000000000",
+     "11222222222333333333333333222222022220000000000000000000000000000000",
+     "11222222222333333333333333333222222320000000000000000000000000000000",
+     "11222211222333333333333333333332222220000000000000000000000000000000",
+     "11222222223333333333333333333333223200000000000000000000000000000000",
+     "11222122222333333333333333333333332220000000000000000000000000000000",
+     "11211122222333333333333333333333332200000000000000000000000000000000",
+     "11212222222333333333333333322233332200000000000000000000000000000000",
+     "11221222222333333333333332222233332200000000000000000000000000000000",
+     "11222222222333333333333332222223332220000000000000000000000000000000",
+     "11222222222233333333333332212222333220000000000000000000000000000000",
+     "11112222222223333333333222212222333222000000000200000000000000000000",
+     "11222222222222333222222222112222233222200000002200000000000000000000",
+     "11212121212122222222222222222222232222220000022222200000000000000000",
+     "11111111111122222222222222222222222222202202022222200000000000000000",
+     "11111111111121111111222122222222222222222222222222200000000000000000",
+     "11111111111111111111111111222222221222222222222222210000000000000000",
+     "11111111111111111111111111111122222222222221211111121000000000000000",
+     "11111111111111111111111111111111222222212110100001221000000000000000",
+     "11111111111111111111111111111111111111111000000000001000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000",
+     "11111111111111111111111111111111111111110000000000000000000000000000"
+    ]
+   },
+   {
+    "id": "sshavreth",
+    "name": "Sshavreth — La Sombra",
+    "color": "#7e57c2",
+    "entity": "sshavreth-f9f8",
+    "levels": [
+     "11111111111111111111111212111212111112121222100000000000000000000000",
+     "11111111111111111112122222222222221222222222200000000000000000000000",
+     "00111111111111111222222323222323222223232333200000000000000000000000",
+     "00001111111111122223233333333333332233333030000000000000000000000000",
+     "00000011111111122333333333333333322222333000000000000000000000000000",
+     "00000000111112222333333333333333322122333000000000000000000000000000",
+     "00000000001112233333333333333333222122220000000000000000000000000000",
+     "00000000000022233333333333333333221111223000000000000000000000000000",
+     "00000000000000333333333333333333221112223000000000000000000000000000",
+     "00000000000000000333333333333333222112233000000000000000000000000000",
+     "00000000000000003333333333333333322122230000000000000000000000000000",
+     "00000000000000003333333333333333322222330000000000000000000000000000",
+     "00000000000000000333333333333333332223333000000000000000000000000000",
+     "00000000000000000000333333333333333333333000000000000000000000000000",
+     "00000000000000000000333033333333333333333300000000000000000000000000",
+     "00000000000000000000003033333333333333333000000000000000000000000000",
+     "00000000000000000000000000322222333333333200000000000000000000000000",
+     "00000000000000000000000000202222222233332220000000000000000000000000",
+     "00000000000000000000000000000022222022222200000000000000000000000000",
+     "00000000000000000000000000000000200000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   },
+   {
+    "id": "aeluthor",
+    "name": "Aeluthor — El Oro",
+    "color": "#e0a800",
+    "entity": "aeluthor-decc",
+    "levels": [
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000002232221000000000000000000000000",
+     "00000000000000000000000000000000000003233221110111010000000000000000",
+     "00000000000000000000000000000000000003333221111001110000000000000000",
+     "00000000000000000000000000000000000022333222220212120000000000000000",
+     "00000000000000000000000000000000000002333322222222222200000000000000",
+     "00000000000000000000000000000000000022333322322323232200000000000000",
+     "00000000000000000000000000000000000022333322333333332200000000000000",
+     "00000000000000000000000000000000000022333322333333332200000000000000",
+     "00000000000000000000000000000000000002233322223233332220000000000000",
+     "00000000000000000000000000000000000002223332222222333220000000000000",
+     "00000000000000000000000000000000000000222333222022222221000000000000",
+     "00000000000000000000000000000000000000022232220011222111000000000000",
+     "00000000000000000000000000000000000000002222200000011111000000000000",
+     "00000000000000000000000000000000000000010020100000011111000000000000",
+     "00000000000000000000000000000000000000000000000000011111000000000000",
+     "00000000000000000000000000000000000000000000000000001111000000000000",
+     "00000000000000000000000000000000000000000000000000000111000000000000",
+     "00000000000000000000000000000000000000000001011110000111000000000000",
+     "00000000000000000000000000000000000000000111111111110111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000",
+     "00000000000000000000000000000000000000001111111111111111000000000000"
+    ]
+   },
+   {
+    "id": "durgak",
+    "name": "Dûrgak — La Forja",
+    "color": "#d9432f",
+    "entity": "durgak-3e28",
+    "levels": [
+     "00000000000000000000000000000000000000000000000000000011121211111111",
+     "00000000000000000000000000000000000000000000000000000012222222111111",
+     "00000000000000000000000000000000000000000000000000000002232322221111",
+     "00000000000000000000000000000000000000000000000000000022233333222211",
+     "00000000000000000000000000000000000000000000000000000022333333332211",
+     "00000000000000000000000000000000000000000000000000000022333333332221",
+     "00000000000000000000000000000000000000000000000000000022333333333222",
+     "00000000000000000000000000000000000000000000000000000022233333333322",
+     "00000000000000000000000000000000000000000000000000000002233333333322",
+     "00000000000000000000000000000000000000000000000000000022233333333322",
+     "00000000000000000000000000000000000000000000000000000022333333333222",
+     "00000000000000000000000000000000000000000000000000000022333333333322",
+     "00000000000000000000000000000000000000000000000000000022333333333322",
+     "00000000000000000000000000000000000000000000000000000002333333333322",
+     "00000000000000000000000000000000000000000000000000000002233333333322",
+     "00000000000000000000000000000000000000000000000000000002333333333222",
+     "00000000000000000000000000000000000000000000000000000022333333333221",
+     "00000000000000000000000000000000000000000000000000000022333333333222",
+     "00000000000000000000000000000000000000000000000000000222333333333322",
+     "00000000000000000000000000000000000000000000000000000222323333333222",
+     "00000000000000000000000000000000000000000000000000002222223333333221",
+     "00000000000000000000000000000000000000000000000000002221222333333221",
+     "00000000000000000000000000000000000000000000000000002221122333333221",
+     "00000000000000000000000000000000000000000000000000000021222333333221",
+     "00000000000000000000000000000000000000000000000000000022223333333221",
+     "00000000000000000000000000000000000000000000000000000022233333332221",
+     "00000000000000000000000000000000000000000000000000000022233333322211",
+     "00000000000000000000000000000000000000000000000000000002233322222111",
+     "00000000000000000000000000000000000000000000000000000002223222211111",
+     "00000000000000000000000000000000000000000000000000000000222221111111",
+     "00000000000000000000000000000000000000000000000000000000112111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111",
+     "00000000000000000000000000000000000000000000000000000000111111111111"
+    ]
+   },
+   {
+    "id": "gulrunekh",
+    "name": "Gulrûnekh — La Podredumbre",
+    "color": "#3f9b3b",
+    "entity": "gulrunekh-17b3",
+    "levels": [
+     "00000000000000000000000000000000000000000000022222121100000000000000",
+     "00000000000000000000000000000000000000000000022222222200000000000000",
+     "00000000000000000000000000000000000000000000033333232220000000000000",
+     "00000000000000000000000000000000000000000303333333333200000000000000",
+     "00000000000000000000000000000000000000000333333333333200000000000000",
+     "00000000000000000000000000000000000000000333333333333200000000000000",
+     "00000000000000000000000000000000000000003333333333332200000000000000",
+     "00000000000000000000000000000000000000000333333333333200000000000000",
+     "00000000000000000000000000000000000000000333333333333220000000000000",
+     "00000000000000000000000000000000000000000333333333333200000000000000",
+     "00000000000000000000000000000000000000003333333333333200000000000000",
+     "00000000000000000000000000000000000000003333333333333200000000000000",
+     "00000000000000000000000000000000000000000333333333333200000000000000",
+     "00000000000000000000000000000000000000000333333333333320000000000000",
+     "00000000000000000000000000000000000000000033333333333330000000000000",
+     "00000000000000000000000000000000000000000333333333333220000000000000",
+     "00000000000000000000000000000000000000000022333222333200000000000000",
+     "00000000000000000000000000000000000000000002222222222200000000000000",
+     "00000000000000000000000000000000000000000022222222222000000000000000",
+     "00000000000000000000000000000000000000000000212111122000000000000000",
+     "00000000000000000000000000000000000000000000001000100000000000000000",
+     "00000000000000000000000000000000000000000000000220000000000000000000",
+     "00000000000000000000000000000000000000000000002000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000",
+     "00000000000000000000000000000000000000000000000000000000000000000000"
+    ]
+   }
+  ],
+  "routes": [
+   {
+    "id": "rt01",
+    "kind": "river",
+    "name": "Aurel",
+    "cells": [
+     "Z18",
+     "Y19",
+     "X18",
+     "W19",
+     "V19",
+     "U20",
+     "T20",
+     "S21",
+     "R21",
+     "Q22",
+     "P21",
+     "O22",
+     "N22",
+     "M23",
+     "L23"
+    ]
+   },
+   {
+    "id": "rt02",
+    "kind": "river",
+    "name": "Ssul",
+    "cells": [
+     "AI18",
+     "AI17",
+     "AI16",
+     "AI15",
+     "AI14"
+    ]
+   },
+   {
+    "id": "rt03",
+    "kind": "river",
+    "name": "Gulkal",
+    "cells": [
+     "BA7",
+     "AZ6",
+     "AY7",
+     "AX7",
+     "AW8",
+     "AW9",
+     "AW10",
+     "AW11",
+     "AW12",
+     "AW13",
+     "AW14",
+     "AV14",
+     "AV15",
+     "AV16",
+     "AV17",
+     "AV18",
+     "AV19"
+    ]
+   },
+   {
+    "id": "rt04",
+    "kind": "river",
+    "name": "Brasa",
+    "cells": [
+     "BI14",
+     "BH14",
+     "BG15",
+     "BG16",
+     "BG17",
+     "BH17",
+     "BH18",
+     "BG19",
+     "BG20"
+    ]
+   },
+   {
+    "id": "rt05",
+    "kind": "river",
+    "name": "Río Alba",
+    "cells": [
+     "AJ18",
+     "AK18",
+     "AL18",
+     "AM19",
+     "AN18",
+     "AO19",
+     "AP19",
+     "AQ20"
+    ]
+   },
+   {
+    "id": "rt06",
+    "kind": "road",
+    "name": "Camino de Sal",
+    "cells": [
+     "M11",
+     "M12",
+     "M13",
+     "L13",
+     "L14",
+     "L15",
+     "L16",
+     "L17",
+     "L18",
+     "L19",
+     "L20",
+     "L21",
+     "L22",
+     "L23",
+     "L24",
+     "L25",
+     "L26",
+     "M27",
+     "M28",
+     "M29",
+     "N29",
+     "N30",
+     "O31",
+     "P30",
+     "Q31",
+     "R30",
+     "S30",
+     "T30",
+     "U30",
+     "V29",
+     "W30",
+     "X29",
+     "Y29",
+     "Y28"
+    ]
+   },
+   {
+    "id": "rt07",
+    "kind": "road",
+    "name": "Paso de las Mil Puertas",
+    "cells": [
+     "AJ21",
+     "AI21",
+     "AI20",
+     "AH19",
+     "AG19",
+     "AG18",
+     "AF17"
+    ]
+   },
+   {
+    "id": "rt08",
+    "kind": "road",
+    "name": "Camino Blanco",
+    "cells": [
+     "AM26",
+     "AM27",
+     "AN27",
+     "AN28",
+     "AO28",
+     "AP27"
+    ]
+   },
+   {
+    "id": "rt09",
+    "kind": "road",
+    "name": "Camino Blanco (2)",
+    "cells": [
+     "AS27",
+     "AT27",
+     "AU27"
+    ]
+   },
+   {
+    "id": "rt10",
+    "kind": "road",
+    "name": "Sendas de la Niebla",
+    "cells": [
+     "AB11",
+     "AC12",
+     "AD12",
+     "AD13",
+     "AE14",
+     "AF14",
+     "AG15",
+     "AH15",
+     "AH16",
+     "AI17",
+     "AI18",
+     "AJ18",
+     "AK19",
+     "AK20",
+     "AL20",
+     "AM21",
+     "AM22",
+     "AN22",
+     "AN23",
+     "AO24",
+     "AO25",
+     "AP25",
+     "AP26"
+    ]
+   },
+   {
+    "id": "rt11",
+    "kind": "road",
+    "name": "Paso del Yunque",
+    "cells": [
+     "BF19",
+     "BE20",
+     "BD20",
+     "BC21",
+     "BC22",
+     "BB22",
+     "BB23",
+     "BA24",
+     "AZ24",
+     "AZ25",
+     "AY26",
+     "AX26"
+    ]
+   },
+   {
+    "id": "rt12",
+    "kind": "road",
+    "name": "Puentes de Raíz 1",
+    "cells": [
+     "AU9",
+     "AV9",
+     "AW10",
+     "AW11",
+     "AX11",
+     "AY12",
+     "AY13",
+     "AY14",
+     "AX14",
+     "AX15"
+    ]
+   },
+   {
+    "id": "rt13",
+    "kind": "road",
+    "name": "Puentes de Raíz 2",
+    "cells": [
+     "AU9",
+     "AV8",
+     "AW8",
+     "AX8",
+     "AY8",
+     "AZ7"
+    ]
+   },
+   {
+    "id": "rt14",
+    "kind": "road",
+    "name": "Gran Calzada de Hierro",
+    "cells": [
+     "BI13",
+     "BI14",
+     "BI15",
+     "BH15",
+     "BH16",
+     "BH17",
+     "BG18",
+     "BG19",
+     "BF19"
+    ]
+   },
+   {
+    "id": "rt15",
+    "kind": "road",
+    "name": "Gran Calzada de Hierro (2)",
+    "cells": [
+     "BH22",
+     "BH23"
+    ]
+   }
+  ]
+ }
+}

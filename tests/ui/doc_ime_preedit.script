@@ -1,0 +1,12 @@
+# Composicion de IME: la preedicion se muestra pero no modifica el documento hasta confirmarla
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1 start
+wait 5
+preedit にほ
+wait 4
+shot C:/Users/Sebas/AppData/Local/Temp/claude/62cbf00b8746ecf8/dcd9c79d-8686-49cf-adca-34d30a0bc060/scratchpad/ime.png
+type 日本
+wait 4
+exit

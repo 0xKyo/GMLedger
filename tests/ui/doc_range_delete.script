@@ -1,0 +1,11 @@
+# Seleccion que cruza bloques + Retroceso: une el principio del primero con el final del ultimo
+wait 20
+ui select Ana
+wait 10
+ui rich.select 1 9 2 2
+wait 5
+key backspace
+wait 4
+key escape
+wait 10
+exit

@@ -1,0 +1,17 @@
+# Escribir /tit y Enter convierte el bloque nuevo en Titulo 1
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+key enter
+wait 3
+type /tit
+wait 4
+key enter
+wait 4
+type Capitulo
+wait 3
+key escape
+wait 10
+exit

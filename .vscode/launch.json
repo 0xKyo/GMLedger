@@ -1,0 +1,43 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "GM Ledger (Debug)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/windows/bin/gml.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "GM Ledger: compilar Debug"
+    },
+    {
+      "name": "GM Ledger (Debug, abrir proyecto…)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/windows/bin/gml.exe",
+      "args": ["--project", "${input:proyecto}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "GM Ledger: compilar Debug"
+    },
+    {
+      "name": "GM Ledger (Tests)",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/windows/bin/GMLTests.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "preLaunchTask": "GM Ledger: tests"
+    }
+  ],
+  "inputs": [
+    {
+      "id": "proyecto",
+      "type": "promptString",
+      "description": "Carpeta del proyecto de campaña",
+      "default": "C:/Campañas/MiCampaña"
+    }
+  ]
+}

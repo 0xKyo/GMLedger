@@ -1,0 +1,200 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/catedral-mayor-de-aurithor.png",
+ "image_size": [
+  2048,
+  1984
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 864.0,
+   "y": 448.0,
+   "icon": "poi",
+   "label": "1. Las puertas de bronce"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1024.0,
+   "y": 1120.0,
+   "icon": "poi",
+   "label": "2. La nave"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 960.0,
+   "y": 1760.0,
+   "icon": "poi",
+   "label": "3. El coro"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 160.0,
+   "y": 896.0,
+   "icon": "poi",
+   "label": "4. La sacristía"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 1856.0,
+   "y": 1280.0,
+   "icon": "poi",
+   "label": "5. La escalinata a la Cima"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 864.0,
+   "y": 224.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 864.0,
+   "y": 160.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 864.0,
+   "y": 96.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 864.0,
+   "y": 288.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 800.0,
+   "y": 416.0,
+   "label": "Dorado Guardia",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 928.0,
+   "y": 544.0,
+   "label": "Dorado Guardia",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 800.0,
+   "y": 352.0,
+   "label": "Hermano de la Alabanza",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 800.0,
+   "y": 1696.0,
+   "label": "Serafín de Alabanza",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Catedral Mayor de Aurithor",
+  "theme": "temple",
+  "seed": 31,
+  "entrance": "door",
+  "cols": 51,
+  "rows": 41,
+  "rooms": [
+   {
+    "name": "Las puertas de bronce",
+    "note": "Dobles, de cinco metros. Se abren con la Lágrima Dorada o por la fuerza.",
+    "size": "s",
+    "floor": "deco",
+    "foes": [
+     "Dorado Guardia",
+     "Dorado Guardia",
+     "Hermano de la Alabanza"
+    ]
+   },
+   {
+    "name": "La nave",
+    "note": "Sala larguísima con bancos y estatuas de santos; los espejos del techo reflejan luz dorada.",
+    "w": 14,
+    "h": 7,
+    "layout": "pews",
+    "props": [
+     "statue:2"
+    ]
+   },
+   {
+    "name": "El coro",
+    "note": "Galería alta con cien cantores y el Serafín de Alabanza cuando el canto se funde.",
+    "size": "l",
+    "layout": "aisle",
+    "props": [
+     "chair:6"
+    ],
+    "foes": [
+     "Serafín de Alabanza"
+    ]
+   },
+   {
+    "name": "La sacristía",
+    "note": "Hábitos de los Cantores, un mapa de la Cima y el libro con los nombres de los Dorados.",
+    "size": "s",
+    "floor": "wood",
+    "props": [
+     "chest",
+     "crate_small",
+     "table"
+    ],
+    "from": 2
+   },
+   {
+    "name": "La escalinata a la Cima",
+    "note": "Mil escalones detrás del altar mayor (puerta oculta a la Fundición tras el altar).",
+    "w": 4,
+    "h": 10,
+    "layout": "aisle",
+    "from": 2,
+    "stairs": true
+   }
+  ]
+ }
+}

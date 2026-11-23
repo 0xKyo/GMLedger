@@ -1,0 +1,15 @@
+# Enter en un título crea un párrafo nuevo debajo
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 0
+wait 5
+type  Maria
+wait 3
+key enter
+wait 3
+type Nueva linea
+wait 3
+key escape
+wait 10
+exit

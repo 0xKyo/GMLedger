@@ -1,0 +1,11 @@
+# Escribir acentos y signos en el editor visual
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+type  ñandú ¿qué? áéíóú
+wait 4
+key escape
+wait 10
+exit

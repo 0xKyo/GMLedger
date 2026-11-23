@@ -1,0 +1,228 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/bosque-de-tumbas-de-vekhlakh.png",
+ "image_size": [
+  2560,
+  1600
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 480.0,
+   "y": 512.0,
+   "icon": "poi",
+   "label": "1. La orilla"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1344.0,
+   "y": 1088.0,
+   "icon": "poi",
+   "label": "2. Bosque de Tumbas"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 2272.0,
+   "y": 1312.0,
+   "icon": "poi",
+   "label": "3. El Árbol Seco"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 2016.0,
+   "y": 288.0,
+   "icon": "poi",
+   "label": "4. Cámara del Hospedero"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 1216.0,
+   "y": 480.0,
+   "icon": "poi",
+   "label": "5. La tumba"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 224.0,
+   "y": 544.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 160.0,
+   "y": 544.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 96.0,
+   "y": 544.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 288.0,
+   "y": 544.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 544.0,
+   "y": 608.0,
+   "label": "Cadáver Brotado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 480.0,
+   "y": 608.0,
+   "label": "Cadáver Brotado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 416.0,
+   "y": 608.0,
+   "label": "Bek",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 2208.0,
+   "y": 1376.0,
+   "label": "Seguidor del Árbol Seco",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 2208.0,
+   "y": 1120.0,
+   "label": "Seguidor del Árbol Seco",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 2016.0,
+   "y": 480.0,
+   "label": "Hospedero Menor",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Bosque de Tumbas de Vekhlakh",
+  "theme": "swamp",
+  "seed": 21,
+  "entrance": "gate",
+  "cols": 50,
+  "rows": 40,
+  "rooms": [
+   {
+    "name": "La orilla",
+    "note": "Cadáveres Brotados y enjambres. Bek espera con una lámpara; una balsa cruza el agua.",
+    "props": [
+     "puddle:3",
+     "plants:2"
+    ],
+    "foes": [
+     "Cadáver Brotado",
+     "Cadáver Brotado",
+     "Bek"
+    ]
+   },
+   {
+    "name": "Bosque de Tumbas",
+    "note": "Lápidas, árboles con rostros y caminos que cambian con la Estación. Trampa: un círculo de hongos que hace dormir.",
+    "size": "xl",
+    "props": [
+     "tree:4",
+     "plants:4",
+     "puddle:2",
+     "trap"
+    ]
+   },
+   {
+    "name": "El Árbol Seco",
+    "note": "Un claro donde queman un árbol vivo. Ofrecen ayuda a cambio de que caiga el Anfitrión.",
+    "size": "l",
+    "shape": "round",
+    "props": [
+     "tree",
+     "campfire",
+     "plants:2"
+    ],
+    "foes": [
+     "Seguidor del Árbol Seco",
+     "Seguidor del Árbol Seco"
+    ]
+   },
+   {
+    "name": "Cámara del Hospedero",
+    "note": "El Hospedero Menor (jefe 5) plantado sobre el cuerpo de Sadriel.",
+    "size": "l",
+    "shape": "round",
+    "props": [
+     "tree:2",
+     "plants:3",
+     "coffin"
+    ],
+    "foes": [
+     "Hospedero Menor"
+    ]
+   },
+   {
+    "name": "La tumba",
+    "note": "Cavidad entre las raíces con los huesos del ángel y el Hueso Sembrado.",
+    "size": "s",
+    "floor": "cracked",
+    "props": [
+     "coffin",
+     "plants"
+    ],
+    "door": "doorway"
+   }
+  ]
+ }
+}

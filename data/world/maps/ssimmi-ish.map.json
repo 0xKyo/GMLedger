@@ -1,0 +1,222 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/ssimmi-ish.png",
+ "image_size": [
+  1792,
+  2112
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 192.0,
+   "y": 1664.0,
+   "icon": "poi",
+   "label": "1. Las Puertas"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 896.0,
+   "y": 800.0,
+   "icon": "poi",
+   "label": "2. Calle de las Casas sin Placas"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 1312.0,
+   "y": 1632.0,
+   "icon": "poi",
+   "label": "3. Plaza del Olvido"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 1056.0,
+   "y": 288.0,
+   "icon": "poi",
+   "label": "4. Iglesia del Nombre Perdido"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 672.0,
+   "y": 1312.0,
+   "icon": "poi",
+   "label": "5. Pozo de Ssimmi"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 1632.0,
+   "y": 640.0,
+   "icon": "poi",
+   "label": "6. Casa de Sserevra"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 224.0,
+   "y": 1888.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 224.0,
+   "y": 1952.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 224.0,
+   "y": 2016.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 224.0,
+   "y": 1824.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 288.0,
+   "y": 1568.0,
+   "label": "Guardia mudo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1248.0,
+   "y": 1376.0,
+   "label": "Sin Nombre",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 1120.0,
+   "y": 1632.0,
+   "label": "Sin Nombre",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 1312.0,
+   "y": 480.0,
+   "label": "Madre Ssimmira",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Ssimmi-Ish",
+  "theme": "crypt",
+  "seed": 151,
+  "entrance": "gate",
+  "cols": 55,
+  "rows": 43,
+  "rooms": [
+   {
+    "name": "Las Puertas",
+    "note": "Puerta de madera sin cerradura; cartel: «No diga su nombre».",
+    "size": "s",
+    "floor": "plain",
+    "foes": [
+     "Guardia mudo"
+    ]
+   },
+   {
+    "name": "Calle de las Casas sin Placas",
+    "note": "Calles casi vacías; las puertas son todas iguales.",
+    "w": 14,
+    "h": 3,
+    "floor": "plain",
+    "props": [
+     "crate_small:2"
+    ]
+   },
+   {
+    "name": "Plaza del Olvido",
+    "note": "Gente que se llama por apodos y juega a recordar.",
+    "size": "xl",
+    "shape": "round",
+    "floor": "plain",
+    "props": [
+     "table",
+     "chair:2",
+     "tree"
+    ],
+    "foes": [
+     "Sin Nombre",
+     "Sin Nombre"
+    ]
+   },
+   {
+    "name": "Iglesia del Nombre Perdido",
+    "note": "Paredes encaladas, bancos sin dorso y estantes de letanías.",
+    "w": 9,
+    "h": 7,
+    "floor": "wood",
+    "layout": "pews",
+    "foes": [
+     "Madre Ssimmira"
+    ],
+    "from": 3
+   },
+   {
+    "name": "Pozo de Ssimmi",
+    "note": "La Grieta de la Niebla: susurra nombres; baja el Olvido a cambio de recuerdos.",
+    "size": "s",
+    "shape": "round",
+    "floor": "cracked",
+    "props": [
+     "puddle:2"
+    ],
+    "from": 3
+   },
+   {
+    "name": "Casa de Sserevra",
+    "note": "Una pared llena de palabras escritas con carbón.",
+    "size": "s",
+    "floor": "wood",
+    "props": [
+     "table",
+     "chair"
+    ],
+    "from": 2
+   }
+  ]
+ }
+}

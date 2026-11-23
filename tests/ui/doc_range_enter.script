@@ -1,0 +1,13 @@
+# Enter con una seleccion entre bloques: borra y parte
+wait 20
+ui select Ana
+wait 10
+ui rich.select 1 9 2 2
+wait 5
+key enter
+wait 4
+type Z
+wait 3
+key escape
+wait 10
+exit

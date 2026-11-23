@@ -1,0 +1,293 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/ssetharaa.png",
+ "image_size": [
+  3328,
+  2112
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 544.0,
+   "y": 1568.0,
+   "icon": "poi",
+   "label": "1. Atrio de Máscaras"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1120.0,
+   "y": 1024.0,
+   "icon": "poi",
+   "label": "2. Pasillo Único"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 1856.0,
+   "y": 1504.0,
+   "icon": "poi",
+   "label": "3. Sala de Buzones"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 2816.0,
+   "y": 1888.0,
+   "icon": "poi",
+   "label": "4. Cámara de los Mudos"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 2912.0,
+   "y": 1120.0,
+   "icon": "poi",
+   "label": "5. La Bóveda del Pacto"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 2624.0,
+   "y": 160.0,
+   "icon": "poi",
+   "label": "6. El Pacto"
+  },
+  {
+   "id": "dg-room-7",
+   "x": 1792.0,
+   "y": 672.0,
+   "icon": "poi",
+   "label": "7. La celda de Veyriel"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 224.0,
+   "y": 1504.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 160.0,
+   "y": 1504.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 96.0,
+   "y": 1504.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 288.0,
+   "y": 1504.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 416.0,
+   "y": 1696.0,
+   "label": "Guardia Sin Rostro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 736.0,
+   "y": 1696.0,
+   "label": "Guardia Sin Rostro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 1184.0,
+   "y": 736.0,
+   "label": "Guardia Sin Rostro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 1184.0,
+   "y": 672.0,
+   "label": "Guardia Sin Rostro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 1824.0,
+   "y": 1568.0,
+   "label": "Sserevra",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 2656.0,
+   "y": 2016.0,
+   "label": "Archivero mudo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-7",
+   "x": 2720.0,
+   "y": 1760.0,
+   "label": "Archivero mudo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-8",
+   "x": 2656.0,
+   "y": 1824.0,
+   "label": "Archivero mudo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-9",
+   "x": 3040.0,
+   "y": 1248.0,
+   "label": "Custodio Ciego",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-10",
+   "x": 1824.0,
+   "y": 736.0,
+   "label": "Veyriel",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Ssetharaa",
+  "theme": "prison",
+  "seed": 131,
+  "entrance": "door",
+  "cols": 59,
+  "rows": 47,
+  "rooms": [
+   {
+    "name": "Atrio de Máscaras",
+    "note": "Entrada: los guardias examinan los rostros.",
+    "size": "l",
+    "floor": "deco",
+    "foes": [
+     "Guardia Sin Rostro",
+     "Guardia Sin Rostro"
+    ]
+   },
+   {
+    "name": "Pasillo Único",
+    "note": "Un solo corredor; cerrar los ojos o usar espejos neutraliza a los guardias.",
+    "w": 3,
+    "h": 12,
+    "foes": [
+     "Guardia Sin Rostro",
+     "Guardia Sin Rostro"
+    ]
+   },
+   {
+    "name": "Sala de Buzones",
+    "note": "Miles de buzones con delaciones; Sserevra los lee en silencio.",
+    "size": "l",
+    "props": [
+     "crate_small:5",
+     "chest"
+    ],
+    "foes": [
+     "Sserevra"
+    ]
+   },
+   {
+    "name": "Cámara de los Mudos",
+    "note": "Archiveros mudos: sobornar, distraer o pasar a escondidas.",
+    "props": [
+     "table:2",
+     "chair"
+    ],
+    "foes": [
+     "Archivero mudo",
+     "Archivero mudo",
+     "Archivero mudo"
+    ]
+   },
+   {
+    "name": "La Bóveda del Pacto",
+    "note": "El Custodio Ciego; se enfrenta con la mecánica de ojos.",
+    "size": "xl",
+    "shape": "round",
+    "floor": "deco",
+    "foes": [
+     "Custodio Ciego"
+    ]
+   },
+   {
+    "name": "El Pacto",
+    "note": "El documento original, con los artículos 6 y 9, y la Pluma de Tinta.",
+    "size": "s",
+    "floor": "deco",
+    "props": [
+     "table",
+     "chest"
+    ],
+    "door": "closed"
+   },
+   {
+    "name": "La celda de Veyriel",
+    "note": "En lo más profundo.",
+    "size": "s",
+    "props": [
+     "chest"
+    ],
+    "foes": [
+     "Veyriel"
+    ],
+    "from": 6,
+    "door": "closed"
+   }
+  ]
+ }
+}

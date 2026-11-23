@@ -1,0 +1,13 @@
+# Convertir y deshacer con Ctrl+Z deja el archivo como estaba
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+ui rich.format h1
+wait 5
+key escape
+wait 5
+key ctrl+z
+wait 15
+exit

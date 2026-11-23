@@ -1,0 +1,21 @@
+# Seleccionar con Mayus+flechas y aplicar negrita
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+key home
+key shift+right
+key shift+right
+key shift+right
+key shift+right
+key shift+right
+key shift+right
+key shift+right
+key shift+right
+wait 3
+key ctrl+b
+wait 3
+key escape
+wait 10
+exit

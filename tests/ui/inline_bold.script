@@ -1,0 +1,13 @@
+# Ctrl+A selecciona TODO el documento (como Google Docs): Ctrl+B pone todo en negrita
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+key ctrl+a
+wait 3
+key ctrl+b
+wait 3
+key escape
+wait 10
+exit

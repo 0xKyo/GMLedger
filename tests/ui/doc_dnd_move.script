@@ -1,0 +1,9 @@
+# Arrastrar y soltar el texto seleccionado lo mueve (y queda seleccionado)
+wait 20
+ui select Ana
+wait 10
+ui rich.select 1 0 1 8
+wait 6
+drag 370 181 420 233
+wait 6
+exit

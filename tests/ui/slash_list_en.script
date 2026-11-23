@@ -1,0 +1,17 @@
+# Ingles: el menu "/" tambien filtra por las palabras clave en espanol y crea una lista
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+key enter
+wait 3
+type /bullet
+wait 4
+key enter
+wait 4
+type new item
+wait 3
+key escape
+wait 10
+exit

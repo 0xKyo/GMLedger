@@ -1,0 +1,245 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/vokhturg.png",
+ "image_size": [
+  2432,
+  1408
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 1216.0,
+   "y": 416.0,
+   "icon": "poi",
+   "label": "1. Empalizada"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 2176.0,
+   "y": 768.0,
+   "icon": "poi",
+   "label": "2. Barracas"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 1408.0,
+   "y": 1184.0,
+   "icon": "poi",
+   "label": "3. Puente de las Cenizas"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 544.0,
+   "y": 992.0,
+   "icon": "poi",
+   "label": "4. Torre de Mando"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 224.0,
+   "y": 224.0,
+   "icon": "poi",
+   "label": "5. Sótano"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 1440.0,
+   "y": 224.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 1440.0,
+   "y": 160.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 1440.0,
+   "y": 96.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 1440.0,
+   "y": 288.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 1376.0,
+   "y": 416.0,
+   "label": "Lanzallamas",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1312.0,
+   "y": 416.0,
+   "label": "Lanzallamas",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 2208.0,
+   "y": 672.0,
+   "label": "Soldado de la Cuota",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 2144.0,
+   "y": 864.0,
+   "label": "Soldado de la Cuota",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 2272.0,
+   "y": 928.0,
+   "label": "Soldado de la Cuota",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 1312.0,
+   "y": 1056.0,
+   "label": "Martillo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-7",
+   "x": 1376.0,
+   "y": 1248.0,
+   "label": "Martillo",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-8",
+   "x": 352.0,
+   "y": 1056.0,
+   "label": "Gunnak",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Vokhtûrg",
+  "theme": "forge",
+  "seed": 161,
+  "entrance": "gate",
+  "cols": 49,
+  "rows": 39,
+  "rooms": [
+   {
+    "name": "Empalizada",
+    "note": "Torres con lanzallamas; sabotear una baja la Muralla en 2.",
+    "w": 14,
+    "h": 3,
+    "floor": "plain",
+    "foes": [
+     "Lanzallamas",
+     "Lanzallamas"
+    ]
+   },
+   {
+    "name": "Barracas",
+    "note": "Soldados con la moral baja.",
+    "size": "l",
+    "floor": "wood",
+    "props": [
+     "bed:5",
+     "chest"
+    ],
+    "foes": [
+     "Soldado de la Cuota",
+     "Soldado de la Cuota",
+     "Soldado de la Cuota"
+    ]
+   },
+   {
+    "name": "Puente de las Cenizas",
+    "note": "Puente de piedra sobre una zanja de ceniza.",
+    "floor": "cracked",
+    "props": [
+     "plants"
+    ],
+    "foes": [
+     "Martillo",
+     "Martillo"
+    ]
+   },
+   {
+    "name": "Torre de Mando",
+    "note": "El comandante Gunnak; deserta si se elimina a Kolgrim de la inspección.",
+    "size": "l",
+    "shape": "round",
+    "floor": "deco",
+    "props": [
+     "table",
+     "chair"
+    ],
+    "foes": [
+     "Gunnak"
+    ]
+   },
+   {
+    "name": "Sótano",
+    "note": "Depósito de armas y comida.",
+    "props": [
+     "crate:3",
+     "barrels:2",
+     "barrels_stacked"
+    ],
+    "from": 4,
+    "stairs": true
+   }
+  ]
+ }
+}

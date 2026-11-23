@@ -1,0 +1,247 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/la-casa-de-las-mareas.png",
+ "image_size": [
+  3008,
+  2112
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 1728.0,
+   "y": 1632.0,
+   "icon": "poi",
+   "label": "1. Vestíbulo de Sellos"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1984.0,
+   "y": 896.0,
+   "icon": "poi",
+   "label": "2. Galería de Deudas"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 1376.0,
+   "y": 288.0,
+   "icon": "poi",
+   "label": "3. Sala de Cuentas"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 704.0,
+   "y": 608.0,
+   "icon": "poi",
+   "label": "4. Compuertas"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 512.0,
+   "y": 1216.0,
+   "icon": "poi",
+   "label": "5. El Salón de las Mareas"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 2848.0,
+   "y": 704.0,
+   "icon": "poi",
+   "label": "6. Oficina de correo privada"
+  },
+  {
+   "id": "dg-room-7",
+   "x": 192.0,
+   "y": 448.0,
+   "icon": "poi",
+   "label": "7. Gran Registro de Cifras"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 1632.0,
+   "y": 1888.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 1632.0,
+   "y": 1952.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 1632.0,
+   "y": 2016.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 1632.0,
+   "y": 1824.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 1568.0,
+   "y": 1568.0,
+   "label": "Escribiente ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1312.0,
+   "y": 224.0,
+   "label": "Contador Ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 1440.0,
+   "y": 160.0,
+   "label": "Contador Ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 1248.0,
+   "y": 352.0,
+   "label": "Contador Ahogado",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 352.0,
+   "y": 992.0,
+   "label": "Mahirum",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "La Casa de las Mareas",
+  "theme": "tides",
+  "seed": 61,
+  "entrance": "door",
+  "cols": 58,
+  "rows": 46,
+  "rooms": [
+   {
+    "name": "Vestíbulo de Sellos",
+    "note": "Un escribiente pide una «entrada»: un contrato corto con letra chica. El contrato es real y vincula.",
+    "floor": "deco",
+    "props": [
+     "table",
+     "chair"
+    ],
+    "foes": [
+     "Escribiente ahogado"
+    ]
+   },
+   {
+    "name": "Galería de Deudas",
+    "note": "Retratos vivientes de deudores que murmuran lo que deben.",
+    "w": 14,
+    "h": 4,
+    "layout": "aisle",
+    "props": [
+     "statue:3"
+    ]
+   },
+   {
+    "name": "Sala de Cuentas",
+    "note": "Tres Contadores Ahogados; si se rompe una cláusula aparece Hashtum.",
+    "size": "l",
+    "floor": "deco",
+    "props": [
+     "table:2"
+    ],
+    "foes": [
+     "Contador Ahogado",
+     "Contador Ahogado",
+     "Contador Ahogado"
+    ]
+   },
+   {
+    "name": "Compuertas",
+    "note": "Una rueda de bronce cambia el nivel del agua: Bajo, Medio o Alto.",
+    "layout": "bridge",
+    "flooded": true
+   },
+   {
+    "name": "El Salón de las Mareas",
+    "note": "Mahirum recibe sobre un estrado; el nivel del agua define dónde se ubica cada uno.",
+    "size": "xl",
+    "floor": "deco",
+    "layout": "aisle",
+    "props": [
+     "statue:2"
+    ],
+    "foes": [
+     "Mahirum"
+    ]
+   },
+   {
+    "name": "Oficina de correo privada",
+    "note": "Puerta con el sello de Sshavreth: cartas de la Sombra.",
+    "size": "s",
+    "floor": "wood",
+    "props": [
+     "table",
+     "chest"
+    ],
+    "from": 2,
+    "door": "secret"
+   },
+   {
+    "name": "Gran Registro de Cifras",
+    "note": "Se llega por la trampilla bajo el estrado del Salón.",
+    "floor": "grid",
+    "props": [
+     "chest:2",
+     "crate_small"
+    ],
+    "from": 5,
+    "door": "secret"
+   }
+  ]
+ }
+}

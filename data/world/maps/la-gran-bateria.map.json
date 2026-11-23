@@ -1,0 +1,272 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/la-gran-bateria.png",
+ "image_size": [
+  2496,
+  1984
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 1760.0,
+   "y": 448.0,
+   "icon": "poi",
+   "label": "1. Calzada de Guardia"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1056.0,
+   "y": 448.0,
+   "icon": "poi",
+   "label": "2. Conductos"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 1984.0,
+   "y": 1024.0,
+   "icon": "poi",
+   "label": "3. Cámaras de Cadenas"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 1920.0,
+   "y": 1696.0,
+   "icon": "poi",
+   "label": "4. Sala de las Máquinas"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 736.0,
+   "y": 1568.0,
+   "icon": "poi",
+   "label": "5. La Gran Batería"
+  },
+  {
+   "id": "dg-room-6",
+   "x": 160.0,
+   "y": 672.0,
+   "icon": "poi",
+   "label": "6. Conducto de escape a la Mina de Kûrg"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 2272.0,
+   "y": 416.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 2336.0,
+   "y": 416.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 2400.0,
+   "y": 416.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 2208.0,
+   "y": 416.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 1760.0,
+   "y": 352.0,
+   "label": "Soldado de la Cuota",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1952.0,
+   "y": 416.0,
+   "label": "Soldado de la Cuota",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 1568.0,
+   "y": 480.0,
+   "label": "Carcelero",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-4",
+   "x": 2208.0,
+   "y": 1056.0,
+   "label": "Carcelero de Cadenas",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-5",
+   "x": 2080.0,
+   "y": 992.0,
+   "label": "Carcelero de Cadenas",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-6",
+   "x": 1888.0,
+   "y": 992.0,
+   "label": "Carcelero de Cadenas",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-7",
+   "x": 1888.0,
+   "y": 1632.0,
+   "label": "Vigía de Hierro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-8",
+   "x": 1888.0,
+   "y": 1504.0,
+   "label": "Vigía de Hierro",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-9",
+   "x": 672.0,
+   "y": 1824.0,
+   "label": "Tûrmund",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "La Gran Batería",
+  "theme": "forge",
+  "seed": 101,
+  "entrance": "door",
+  "cols": 65,
+  "rows": 52,
+  "rooms": [
+   {
+    "name": "Calzada de Guardia",
+    "note": "Soldados de la Cuota y Carceleros. Se entra con un disfraz o con papeles de Mahirum.",
+    "w": 13,
+    "h": 4,
+    "props": [
+     "crate:2"
+    ],
+    "foes": [
+     "Soldado de la Cuota",
+     "Soldado de la Cuota",
+     "Carcelero"
+    ]
+   },
+   {
+    "name": "Conductos",
+    "note": "Tuberías de vapor y cables; el Calor sube 1 por ronda.",
+    "w": 3,
+    "h": 12,
+    "floor": "cracked",
+    "props": [
+     "puddle:2"
+    ]
+   },
+   {
+    "name": "Cámaras de Cadenas",
+    "note": "Decenas de ángeles en celdas de hierro. Bahariel pide que le cuenten qué pasó afuera.",
+    "size": "xl",
+    "floor": "grid",
+    "props": [
+     "chair:3"
+    ],
+    "foes": [
+     "Carcelero de Cadenas",
+     "Carcelero de Cadenas",
+     "Carcelero de Cadenas"
+    ]
+   },
+   {
+    "name": "Sala de las Máquinas",
+    "note": "Engranajes y pistones; un panel de palancas bloquea a los Vigías. Plano de todos los cables.",
+    "size": "l",
+    "props": [
+     "campfire:2",
+     "crate",
+     "cart"
+    ],
+    "foes": [
+     "Vigía de Hierro",
+     "Vigía de Hierro"
+    ]
+   },
+   {
+    "name": "La Gran Batería",
+    "note": "Cámara circular con Tûrmund conectado a todos los cables.",
+    "size": "xl",
+    "shape": "round",
+    "floor": "deco",
+    "props": [
+     "campfire"
+    ],
+    "foes": [
+     "Tûrmund"
+    ]
+   },
+   {
+    "name": "Conducto de escape a la Mina de Kûrg",
+    "note": "Detrás de la Gran Batería.",
+    "w": 3,
+    "h": 9,
+    "from": 5,
+    "door": "secret",
+    "stairs": true
+   }
+  ]
+ }
+}

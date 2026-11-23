@@ -1,0 +1,13 @@
+# Flecha arriba en la primera linea pasa al bloque anterior
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1 start
+wait 5
+key up
+wait 4
+type X
+wait 3
+key escape
+wait 10
+exit

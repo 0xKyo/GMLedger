@@ -1,0 +1,190 @@
+{
+ "format": 1,
+ "image": "assets/dungeons/horno-9-de-gorndun.png",
+ "image_size": [
+  2688,
+  1856
+ ],
+ "grid": {
+  "type": "square",
+  "size": 64.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "color": "#000000",
+  "opacity": 0.10000000149011612
+ },
+ "scale": {
+  "unit": "m",
+  "units_per_pixel": 0.0,
+  "units_per_cell": 1.5
+ },
+ "pins": [
+  {
+   "id": "dg-room-1",
+   "x": 2240.0,
+   "y": 192.0,
+   "icon": "poi",
+   "label": "1. Portón de turno"
+  },
+  {
+   "id": "dg-room-2",
+   "x": 1632.0,
+   "y": 768.0,
+   "icon": "poi",
+   "label": "2. Sala de fuelles"
+  },
+  {
+   "id": "dg-room-3",
+   "x": 704.0,
+   "y": 1056.0,
+   "icon": "poi",
+   "label": "3. Pasarela de las palancas"
+  },
+  {
+   "id": "dg-room-4",
+   "x": 352.0,
+   "y": 416.0,
+   "icon": "poi",
+   "label": "4. Cuarto de la colada"
+  },
+  {
+   "id": "dg-room-5",
+   "x": 1760.0,
+   "y": 1696.0,
+   "icon": "poi",
+   "label": "5. Cuarto de herramientas"
+  }
+ ],
+ "tokens": [
+  {
+   "id": "dg-pj-1",
+   "x": 2464.0,
+   "y": 160.0,
+   "label": "PJ1",
+   "color": "#4caf50",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-2",
+   "x": 2528.0,
+   "y": 160.0,
+   "label": "PJ2",
+   "color": "#9c27b0",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-3",
+   "x": 2592.0,
+   "y": 160.0,
+   "label": "PJ3",
+   "color": "#f44336",
+   "size": 1.0
+  },
+  {
+   "id": "dg-pj-4",
+   "x": 2400.0,
+   "y": 160.0,
+   "label": "PJ4",
+   "color": "#ffeb3b",
+   "size": 1.0
+  },
+  {
+   "id": "dg-foe-1",
+   "x": 2144.0,
+   "y": 288.0,
+   "label": "Cobrador de fichas",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-2",
+   "x": 1824.0,
+   "y": 928.0,
+   "label": "Obreros",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  },
+  {
+   "id": "dg-foe-3",
+   "x": 352.0,
+   "y": 672.0,
+   "label": "Capataz",
+   "color": "#c0392b",
+   "size": 1.0,
+   "hidden": true
+  }
+ ],
+ "strokes": [],
+ "fog": {
+  "enabled": false,
+  "initial": "hidden",
+  "ops": []
+ },
+ "dungeon": {
+  "name": "Horno 9 de Gorndûn",
+  "theme": "forge",
+  "seed": 51,
+  "entrance": "door",
+  "cols": 49,
+  "rows": 39,
+  "rooms": [
+   {
+    "name": "Portón de turno",
+    "note": "Un soldado de la Cuota cobra fichas. Se entra con una ficha o colándose.",
+    "size": "s",
+    "props": [
+     "crate_small"
+    ],
+    "foes": [
+     "Cobrador de fichas"
+    ]
+   },
+   {
+    "name": "Sala de fuelles",
+    "note": "Seis fuelles gigantes movidos por obreros; desde aquí se controla el aire.",
+    "size": "l",
+    "props": [
+     "crate:2",
+     "barrels"
+    ],
+    "foes": [
+     "Obreros"
+    ]
+   },
+   {
+    "name": "Pasarela de las palancas",
+    "note": "Pasarela alta con el tablero de control: reducir el aire apaga el horno de a poco.",
+    "w": 12,
+    "h": 3,
+    "floor": "grid",
+    "props": [
+     "chest"
+    ]
+   },
+   {
+    "name": "Cuarto de la colada",
+    "note": "Olla de hierro fundido sobre cadenas. Peligro: hierro líquido.",
+    "size": "xl",
+    "shape": "round",
+    "layout": "cauldron",
+    "foes": [
+     "Capataz"
+    ]
+   },
+   {
+    "name": "Cuarto de herramientas",
+    "note": "Las llaves del tablero.",
+    "size": "s",
+    "props": [
+     "chest",
+     "crate:2"
+    ],
+    "from": 2
+   }
+  ]
+ }
+}

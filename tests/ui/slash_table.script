@@ -1,0 +1,21 @@
+# Insertar una tabla con /tabla y completar celdas (Tab pasa a la siguiente)
+wait 20
+ui select Ana
+wait 10
+ui rich.activate 1
+wait 5
+key enter
+wait 3
+type /tabla
+wait 4
+key enter
+wait 6
+type Dato A
+wait 3
+key tab
+wait 3
+type Dato B
+wait 3
+key escape
+wait 10
+exit
